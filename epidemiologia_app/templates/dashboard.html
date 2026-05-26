@@ -1,0 +1,94 @@
+{% extends "base.html" %}
+{% block top_title %}Mapa de Monitoramento Geografico{% endblock %}
+{% block page_class %}map-page{% endblock %}
+{% block content %}
+<section class="geo-shell">
+  <aside class="geo-filters">
+    <h1>Filtros de Monitoramento</h1>
+    <form method="get" id="map-filter-form">
+      <label>Buscar regiao ou patogeno
+        <input name="busca" placeholder="Buscar regiao ou patogeno..." value="{{ busca }}">
+      </label>
+
+      <label>Doenca Epidemiologica
+        <select name="doenca">
+          {% for item in ["Dengue", "COVID-19", "Todas"] %}
+            <option value="{{ item }}" {% if doenca == item %}selected{% endif %}>{{ item }}</option>
+          {% endfor %}
+        </select>
+      </label>
+
+      <div class="date-filter">
+        <label>Periodo de Analise
+          <input type="date" name="data_inicio" value="{{ data_inicio }}">
+        </label>
+        <label>
+          <span>&nbsp;</span>
+          <input type="date" name="data_fim" value="{{ data_fim }}">
+        </label>
+      </div>
+
+      <div class="bairro-checks">
+        <span>Bairros Criticos</span>
+        {% for bairro in bairros %}
+          <label><input type="checkbox" name="bairros" value="{{ bairro }}" {% if bairro in selected_bairros %}checked{% endif %}>{{ bairro }}</label>
+        {% endfor %}
+      </div>
+
+      <button class="button primary" type="submit">Aplicar filtros</button>
+    </form>
+
+    <div class="risk-legend-block">
+      <h2>Legenda de Risco</h2>
+      <span><b class="alto"></b>Surto Ativo (Alto)</span>
+      <span><b class="medio"></b>Alerta (Medio)</span>
+      <span><b class="baixo"></b>Estavel (Baixo)</span>
+    </div>
+  </aside>
+
+  <section class="geo-map-area">
+    <div class="geo-toolbar">
+      <strong>{{ total_filtrado }} registros no filtro atual</strong>
+      <a href="{{ url_for('patients', bairro=bairro_ativo.nome if bairro_ativo else '') }}">Ver pacientes filtrados</a>
+    </div>
+
+    <div class="live-map">
+      {{ map_html|safe }}
+    </div>
+
+    {% if bairro_ativo %}
+    <article class="floating-risk-card">
+      <span class="risk-close">x</span>
+      <small class="risk-chip">Alto risco</small>
+      <h2>{{ bairro_ativo.nome }}</h2>
+      <div class="risk-numbers">
+        <div>
+          <span>Casos Ativos</span>
+          <strong>{{ bairro_ativo.positivos }}</strong>
+        </div>
+        <div>
+          <span>Tendencia</span>
+          <strong>{{ "+" if tendencia >= 0 else "" }}{{ tendencia }}%</strong>
+        </div>
+      </div>
+      <h3>Evolucao Semanal</h3>
+      <div class="mini-bars">
+        {% set max_bar = ([1] + evolucao_bairro|map(attribute='total')|list)|max %}
+        {% for item in evolucao_bairro %}
+          <span>
+            <b style="height: {{ 18 + ((item.total / max_bar) * 52)|round|int }}px"></b>
+            <em>{{ item.label }}</em>
+          </span>
+        {% endfor %}
+      </div>
+      <a class="detail-report-button" href="{{ url_for('patients', bairro=bairro_ativo.nome) }}">Ver Relatorio Detalhado</a>
+    </article>
+
+    <article class="triage-alert-card">
+      <strong>Equipe de Triagem em Alerta</strong>
+      <span>{{ bairro_ativo.nome }} tem {{ bairro_ativo.criticos }} registros criticos no filtro atual.</span>
+    </article>
+    {% endif %}
+  </section>
+</section>
+{% endblock %}

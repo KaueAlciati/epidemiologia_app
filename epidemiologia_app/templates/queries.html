@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Consultas epidemiologicas complexas</h1>
+
+<section class="query-section">
+  <h2>Casos positivos por faixa etaria</h2>
+  <table>
+    <thead><tr><th>Faixa</th><th>Total</th><th>Generos registrados</th></tr></thead>
+    <tbody>
+      {% for item in positivos_faixa_genero %}
+        <tr><td>{{ item.faixa_etaria }}</td><td>{{ item.total }}</td><td>{{ item.generos|join(", ") }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+
+<section class="query-section">
+  <h2>Media de gravidade por bairro e condicao</h2>
+  <table>
+    <thead><tr><th>Bairro</th><th>Condicao</th><th>Media</th><th>Total</th></tr></thead>
+    <tbody>
+      {% for item in gravidade_bairro_condicao %}
+        <tr><td>{{ item.bairro }}</td><td>{{ item.condicao }}</td><td>{{ item.media_gravidade }}</td><td>{{ item.total }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+
+<section class="query-section">
+  <h2>Viagens, febre e positivos</h2>
+  <table>
+    <thead><tr><th>Local visitado</th><th>Triagens</th><th>Positivos</th></tr></thead>
+    <tbody>
+      {% for item in viagens_febre %}
+        <tr><td>{{ item.local }}</td><td>{{ item.triagens }}</td><td>{{ item.positivos }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+
+<section class="query-section">
+  <h2>Evolucao semanal</h2>
+  <table>
+    <thead><tr><th>Ano</th><th>Semana</th><th>Total</th><th>Positivos</th><th>Negativos</th><th>Aguardando</th><th>Nao realizado</th></tr></thead>
+    <tbody>
+      {% for item in evolucao_semanal %}
+        <tr><td>{{ item.ano }}</td><td>{{ item.semana }}</td><td>{{ item.total }}</td><td>{{ item.positivos }}</td><td>{{ item.negativos }}</td><td>{{ item.aguardando }}</td><td>{{ item.nao_realizado }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endblock %}

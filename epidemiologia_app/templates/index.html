@@ -1,0 +1,102 @@
+{% extends "base.html" %}
+{% block top_title %}Dashboard Epidemiologico{% endblock %}
+{% block content %}
+<section class="dashboard-title">
+  <h1>EpiMonitor Pro</h1>
+  <span>{{ alertas_ativos }} Alertas Ativos</span>
+</section>
+
+<section class="metric-grid">
+  <article class="metric-card">
+    <span class="metric-icon blue">+</span>
+    <div>
+      <small>Total de Triagens</small>
+      <strong>{{ "{:,}".format(total_triagens).replace(",", ".") }}</strong>
+    </div>
+  </article>
+  <article class="metric-card">
+    <span class="metric-icon cyan">o</span>
+    <div>
+      <small>Casos Positivos</small>
+      <strong>{{ "{:,}".format(casos_positivos).replace(",", ".") }}</strong>
+    </div>
+  </article>
+  <article class="metric-card">
+    <span class="metric-icon gray">~</span>
+    <div>
+      <small>Media de Gravidade</small>
+      <strong>{{ media_gravidade }}</strong>
+    </div>
+  </article>
+  <article class="metric-card danger-metric">
+    <span class="metric-icon red">!</span>
+    <div>
+      <small>Alertas Ativos</small>
+      <strong>{{ alertas_ativos }}</strong>
+    </div>
+  </article>
+</section>
+
+<section class="dashboard-grid">
+  <article class="dashboard-panel chart-panel">
+    <header>
+      <h2>Evolucao Semanal de Casos</h2>
+      <div class="chart-legend">
+        <span><b class="dot dengue"></b>Dengue</span>
+        <span><b class="dot covid"></b>COVID-19</span>
+      </div>
+    </header>
+    <canvas id="weeklyChart" width="720" height="330" data-labels='{{ chart_labels|tojson }}' data-dengue='{{ dengue_series|tojson }}' data-covid='{{ covid_series|tojson }}'></canvas>
+  </article>
+
+  <article class="dashboard-panel risk-map-card">
+    <h2>Areas de Risco</h2>
+    <p>Calor Epidemiologico (Setores A-F)</p>
+    <div class="risk-map-visual">
+      {% for area in areas_risco %}
+        <span class="risk-point point-{{ loop.index }}" title="{{ area._id }}: {{ area.positivos }} positivos"></span>
+      {% endfor %}
+      <div class="risk-core"></div>
+      <div class="risk-map-legend">
+        <span><b class="critical"></b>Critico</span>
+        <span><b class="warning"></b>Alerta</span>
+      </div>
+    </div>
+  </article>
+</section>
+
+<section class="recent-panel">
+  <header>
+    <h2>Triagens Recentes</h2>
+    <a href="{{ url_for('patients') }}">Ver Todos</a>
+  </header>
+  <table class="recent-table">
+    <thead>
+      <tr>
+        <th>Paciente</th>
+        <th>Sintomas</th>
+        <th>Gravidade</th>
+        <th>Resultado</th>
+        <th>Acoes</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for r in recentes %}
+      <tr>
+        <td><strong>{{ r.nome_completo }}</strong><small>ID: #{{ r.short_id }}</small></td>
+        <td>{{ r.sintomas_relatados[:3]|join(", ") }}</td>
+        <td><span class="level-pill level-{{ r.nivel_gravidade_risco }}">Nivel {{ r.nivel_gravidade_risco }}</span></td>
+        <td>
+          {% if r.resultado_exame == "Positivo" %}
+            <span class="recent-result positive">Positivo ({{ r.doenca }})</span>
+          {% else %}
+            <span class="recent-result neutral">{{ r.resultado_label }}</span>
+          {% endif %}
+        </td>
+        <td><a class="eye-link" href="{{ url_for('detail', id=r._id) }}">Ver</a></td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</section>
+{% endblock %}

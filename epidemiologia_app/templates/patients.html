@@ -1,0 +1,120 @@
+{% extends "base.html" %}
+{% block top_title %}Gestao de Pacientes e Triagens{% endblock %}
+{% block content %}
+<section class="patients-heading">
+  <h1>Pacientes</h1>
+  <form class="patients-search" method="get">
+    <input name="q" placeholder="Buscar por nome ou CPF..." value="{{ request.args.get('q', '') }}">
+    <button class="icon-button" type="submit">Buscar</button>
+  </form>
+</section>
+
+<form class="patients-filters" method="get">
+  <input type="hidden" name="q" value="{{ request.args.get('q', '') }}">
+  <label>Filtrar por bairro
+    <select name="bairro">
+      <option value="">Todos os bairros</option>
+      {% for item in bairros %}
+        <option value="{{ item }}" {% if request.args.get('bairro') == item %}selected{% endif %}>{{ item }}</option>
+      {% endfor %}
+    </select>
+  </label>
+  <label>Resultado
+    <select name="resultado">
+      <option value="">Todos os resultados</option>
+      {% for item in resultados_opcoes %}
+        <option value="{{ item }}" {% if request.args.get('resultado') == item %}selected{% endif %}>{{ item }}</option>
+      {% endfor %}
+    </select>
+  </label>
+  <label>Nivel de risco
+    <select name="risco">
+      <option value="">Todos os niveis</option>
+      {% for item in [1,2,3,4,5] %}
+        <option value="{{ item }}" {% if request.args.get('risco') == item|string %}selected{% endif %}>Nivel {{ item }}</option>
+      {% endfor %}
+    </select>
+  </label>
+  <button class="button primary" type="submit">Filtrar</button>
+  <a class="button primary" href="{{ url_for('create') }}">+ Novo Registro</a>
+</form>
+
+<section class="monitor-card">
+  <header class="monitor-card-head">
+    <h2>Lista de Monitoramento</h2>
+    <span>{{ total_filtrado }} Pacientes Encontrados</span>
+  </header>
+  <div class="patients-table-wrap">
+    <table class="patients-table">
+      <thead>
+        <tr>
+          <th>Nome completo</th>
+          <th>CPF</th>
+          <th>Data triagem</th>
+          <th>Bairro</th>
+          <th>Gravidade</th>
+          <th>Resultado</th>
+          <th>Acoes</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for r in registros %}
+        <tr>
+          <td><strong>{{ r.nome_completo }}</strong></td>
+          <td>{{ r.cpf_paciente }}</td>
+          <td>{{ r.data_triagem.strftime('%d/%m/%Y') if r.data_triagem else '-' }}</td>
+          <td>{{ r.endereco.bairro }}</td>
+          <td><span class="severity severity-{{ r.gravidade_label|lower }}">{{ r.gravidade_label }}</span></td>
+          <td><span class="result result-{{ r.resultado_exame|lower|replace(' ', '-') }}">{{ r.resultado_label }}</span></td>
+          <td class="patient-actions">
+            <a href="{{ url_for('detail', id=r._id) }}" title="Abrir">Ver</a>
+            <a href="{{ url_for('update', id=r._id) }}" title="Editar">Editar</a>
+            <a href="{{ url_for('report', id=r._id) }}" title="PDF">PDF</a>
+          </td>
+        </tr>
+        {% else %}
+        <tr>
+          <td colspan="7">Nenhum paciente encontrado para os filtros selecionados.</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <footer class="pagination-row">
+    <span>Pagina {{ page }} de {{ total_pages }}</span>
+    <div class="pagination">
+      {% set prev_page = page - 1 %}
+      {% set next_page = page + 1 %}
+      <a class="{% if page == 1 %}disabled{% endif %}" href="{{ url_for('patients', q=request.args.get('q',''), bairro=request.args.get('bairro',''), resultado=request.args.get('resultado',''), risco=request.args.get('risco',''), page=prev_page) }}">&lt;</a>
+      {% for item in range(1, total_pages + 1) %}
+        {% if item <= 3 or item == total_pages or (item >= page - 1 and item <= page + 1) %}
+          <a class="{% if item == page %}active{% endif %}" href="{{ url_for('patients', q=request.args.get('q',''), bairro=request.args.get('bairro',''), resultado=request.args.get('resultado',''), risco=request.args.get('risco',''), page=item) }}">{{ item }}</a>
+        {% elif item == 4 and page < total_pages - 2 %}
+          <span>...</span>
+        {% endif %}
+      {% endfor %}
+      <a class="{% if page == total_pages %}disabled{% endif %}" href="{{ url_for('patients', q=request.args.get('q',''), bairro=request.args.get('bairro',''), resultado=request.args.get('resultado',''), risco=request.args.get('risco',''), page=next_page) }}">&gt;</a>
+    </div>
+  </footer>
+</section>
+
+<section class="patient-summary-grid">
+  <article class="summary-card red">
+    <span>Novas triagens</span>
+    <strong>{{ novas_triagens }}</strong>
+  </article>
+  <article class="summary-card blue">
+    <span>Total monitorados</span>
+    <strong>{{ total_monitorados }}</strong>
+  </article>
+  <article class="summary-card gray">
+    <span>Bairros afetados</span>
+    <strong>{{ bairros_afetados }}</strong>
+  </article>
+  <article class="quick-card">
+    <h2>Acesso Rapido</h2>
+    <p>Gerar relatorio consolidado do ultimo periodo de monitoramento.</p>
+    <a href="{{ url_for('patients_report') }}">Download PDF</a>
+  </article>
+</section>
+{% endblock %}

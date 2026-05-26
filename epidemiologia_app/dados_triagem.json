@@ -1,0 +1,5703 @@
+[
+  {
+    "cpf_paciente": "819.600.133-94",
+    "nome_completo": "Apollo Sousa",
+    "data_nascimento": {
+      "$date": "2020-05-30T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-18T00:53:55.306135Z"
+    },
+    "dados_demograficos": {
+      "idade": 5,
+      "genero": "Feminino",
+      "ocupacao": "Estudante"
+    },
+    "endereco": {
+      "logradouro": "Feira Pietro Carvalho",
+      "numero": "3267",
+      "bairro": "Campo Belo",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "cep": "81960013"
+    },
+    "sintomas_relatados": [
+      "Febre"
+    ],
+    "temperatura_corporal": 37.7,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Lisboa",
+        "Rio de Janeiro"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Hipertensao",
+      "Gestante"
+    ],
+    "resultado_exame": "Aguardando",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Magnam ad dicta officiis molestias dolore nihil repellat ab rem."
+  },
+  {
+    "cpf_paciente": "161.559.407-89",
+    "nome_completo": "Dr. Eduardo Cunha",
+    "data_nascimento": {
+      "$date": "1990-11-26T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-14T16:53:55.306436Z"
+    },
+    "dados_demograficos": {
+      "idade": 35,
+      "genero": "Nao informado",
+      "ocupacao": "Professor"
+    },
+    "endereco": {
+      "logradouro": "Colônia Francisco Garcia",
+      "numero": "9054",
+      "bairro": "Santana",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "cep": "55940781"
+    },
+    "sintomas_relatados": [
+      "Nausea",
+      "Perda de Paladar"
+    ],
+    "temperatura_corporal": 39.8,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Brasilia",
+        "Salvador"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Asma",
+      "Hipertensao"
+    ],
+    "resultado_exame": "Nao Realizado",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Aspernatur eos occaecati suscipit facere deleniti architecto optio quo voluptates sequi sint."
+  },
+  {
+    "cpf_paciente": "647.525.534-30",
+    "nome_completo": "Rafael Porto",
+    "data_nascimento": {
+      "$date": "1985-02-13T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-20T22:53:55.306622Z"
+    },
+    "dados_demograficos": {
+      "idade": 41,
+      "genero": "Feminino",
+      "ocupacao": "Estudante"
+    },
+    "endereco": {
+      "logradouro": "Esplanada Ester Fogaça",
+      "numero": "2813",
+      "bairro": "Mooca",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "cep": "41928327"
+    },
+    "sintomas_relatados": [
+      "Febre"
+    ],
+    "temperatura_corporal": 37.7,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Buenos Aires",
+        "Lisboa"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Asma"
+    ],
+    "resultado_exame": "Aguardando",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Earum unde porro dolor eveniet quisquam animi reprehenderit rem illo architecto totam."
+  },
+  {
+    "cpf_paciente": "953.767.242-55",
+    "nome_completo": "Sra. Hadassa Rezende",
+    "data_nascimento": {
+      "$date": "2010-07-30T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-19T20:53:55.306794Z"
+    },
+    "dados_demograficos": {
+      "idade": 15,
+      "genero": "Outro",
+      "ocupacao": "Analista"
+    },
+    "endereco": {
+      "logradouro": "Passarela Maria Cecília Casa Grande",
+      "numero": "9587",
+      "bairro": "Campo Belo",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "cep": "23884-969"
+    },
+    "sintomas_relatados": [
+      "Fadiga",
+      "Falta de Ar",
+      "Dor no Corpo",
+      "Febre",
+      "Perda de Olfato"
+    ],
+    "temperatura_corporal": 37.4,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 1,
+    "observacoes_medicas": "Facere voluptatum consequuntur laudantium quidem similique corrupti cum perspiciatis nisi harum nisi iusto."
+  },
+  {
+    "cpf_paciente": "691.669.784-91",
+    "nome_completo": "Alexia Rodrigues",
+    "data_nascimento": {
+      "$date": "1967-08-08T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-12T19:53:55.306949Z"
+    },
+    "dados_demograficos": {
+      "idade": 58,
+      "genero": "Feminino",
+      "ocupacao": "Analista"
+    },
+    "endereco": {
+      "logradouro": "Condomínio de Rodrigues",
+      "numero": "8807",
+      "bairro": "Santana",
+      "cidade": "Osasco",
+      "uf": "SP",
+      "cep": "51462-704"
+    },
+    "sintomas_relatados": [
+      "Tosse",
+      "Dor de Garganta"
+    ],
+    "temperatura_corporal": 36.0,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Salvador",
+        "Manaus"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Diabetes",
+      "Gestante",
+      "Imunossupressao"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Quis magni autem numquam sapiente magni dicta fugiat cum veritatis ullam ullam nobis laborum."
+  },
+  {
+    "cpf_paciente": "489.325.288-70",
+    "nome_completo": "Dr. Isaque Araújo",
+    "data_nascimento": {
+      "$date": "1948-08-10T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-01-24T19:53:55.307350Z"
+    },
+    "dados_demograficos": {
+      "idade": 77,
+      "genero": "Outro",
+      "ocupacao": "Comerciante"
+    },
+    "endereco": {
+      "logradouro": "Travessa Barros",
+      "numero": "329",
+      "bairro": "Vila Mariana",
+      "cidade": "Osasco",
+      "uf": "SP",
+      "cep": "71822782"
+    },
+    "sintomas_relatados": [
+      "Nausea"
+    ],
+    "temperatura_corporal": 39.7,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Imunossupressao",
+      "Hipertensao"
+    ],
+    "resultado_exame": "Nao Realizado",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Minus non vitae ut quidem porro quae id perferendis fuga tempore."
+  },
+  {
+    "cpf_paciente": "822.782.489-79",
+    "nome_completo": "Josué Câmara",
+    "data_nascimento": {
+      "$date": "1994-10-31T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-28T13:53:55.307459Z"
+    },
+    "dados_demograficos": {
+      "idade": 31,
+      "genero": "Masculino",
+      "ocupacao": "Analista"
+    },
+    "endereco": {
+      "logradouro": "Loteamento Almeida",
+      "numero": "5117",
+      "bairro": "Campo Belo",
+      "cidade": "Osasco",
+      "uf": "SP",
+      "cep": "93010310"
+    },
+    "sintomas_relatados": [
+      "Fadiga",
+      "Febre",
+      "Perda de Olfato"
+    ],
+    "temperatura_corporal": 37.6,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Manaus",
+        "Rio de Janeiro",
+        "Salvador"
+      ]
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Aguardando",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Architecto dolores pariatur distinctio consequatur vel necessitatibus labore quos rem deleniti atque."
+  },
+  {
+    "cpf_paciente": "010.310.518-21",
+    "nome_completo": "Dr. Noah Martins",
+    "data_nascimento": {
+      "$date": "1992-01-19T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-21T11:53:55.307609Z"
+    },
+    "dados_demograficos": {
+      "idade": 34,
+      "genero": "Nao informado",
+      "ocupacao": "Motorista"
+    },
+    "endereco": {
+      "logradouro": "Avenida de Rocha",
+      "numero": "8844",
+      "bairro": "Pinheiros",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "cep": "06513338"
+    },
+    "sintomas_relatados": [
+      "Tosse Seca",
+      "Dor no Corpo"
+    ],
+    "temperatura_corporal": 38.3,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Consequuntur delectus iure soluta asperiores repellat sequi atque officiis molestiae accusamus at quidem dolores."
+  },
+  {
+    "cpf_paciente": "701.065.133-70",
+    "nome_completo": "Rafaela Cunha",
+    "data_nascimento": {
+      "$date": "1988-09-11T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-27T02:53:55.307730Z"
+    },
+    "dados_demograficos": {
+      "idade": 37,
+      "genero": "Nao informado",
+      "ocupacao": "Motorista"
+    },
+    "endereco": {
+      "logradouro": "Avenida Lucas Garcia",
+      "numero": "6922",
+      "bairro": "Pinheiros",
+      "cidade": "Osasco",
+      "uf": "SP",
+      "cep": "64746872"
+    },
+    "sintomas_relatados": [
+      "Manchas na Pele",
+      "Coriza"
+    ],
+    "temperatura_corporal": 37.7,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Hipertensao",
+      "Diabetes",
+      "Imunossupressao"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Error voluptas neque molestiae quibusdam animi nesciunt magnam sequi culpa."
+  },
+  {
+    "cpf_paciente": "013.267.736-90",
+    "nome_completo": "Francisco Azevedo",
+    "data_nascimento": {
+      "$date": "2002-07-02T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-01-26T18:53:55.307852Z"
+    },
+    "dados_demograficos": {
+      "idade": 23,
+      "genero": "Masculino",
+      "ocupacao": "Comerciante"
+    },
+    "endereco": {
+      "logradouro": "Campo de Rocha",
+      "numero": "45",
+      "bairro": "Campo Belo",
+      "cidade": "Osasco",
+      "uf": "SP",
+      "cep": "61939909"
+    },
+    "sintomas_relatados": [
+      "Coriza"
+    ],
+    "temperatura_corporal": 39.9,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Recife",
+        "Manaus"
+      ]
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "In nesciunt minima vel dignissimos quaerat dolores id."
+  },
+  {
+    "cpf_paciente": "500.978.820-97",
+    "nome_completo": "Letícia Marques",
+    "data_nascimento": {
+      "$date": "2024-10-19T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-17T17:53:55.307945Z"
+    },
+    "dados_demograficos": {
+      "idade": 1,
+      "genero": "Masculino",
+      "ocupacao": "Professor"
+    },
+    "endereco": {
+      "logradouro": "Campo Antony Marques",
+      "numero": "9759",
+      "bairro": "Vila Mariana",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "cep": "18384251"
+    },
+    "sintomas_relatados": [
+      "Falta de Ar",
+      "Nausea",
+      "Coriza",
+      "Tosse",
+      "Fadiga"
+    ],
+    "temperatura_corporal": 37.4,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Hipertensao",
+      "Diabetes"
+    ],
+    "resultado_exame": "Aguardando",
+    "nivel_gravidade_risco": 1,
+    "observacoes_medicas": "Fuga culpa rerum provident nostrum voluptates omnis ab repellendus error."
+  },
+  {
+    "cpf_paciente": "543.534.624-07",
+    "nome_completo": "Davi Luiz da Luz",
+    "data_nascimento": {
+      "$date": "2023-09-03T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-24T09:53:55.308067Z"
+    },
+    "dados_demograficos": {
+      "idade": 2,
+      "genero": "Feminino",
+      "ocupacao": "Professor"
+    },
+    "endereco": {
+      "logradouro": "Colônia Souza",
+      "numero": "7518",
+      "bairro": "Vila Mariana",
+      "cidade": "Sao Paulo",
+      "uf": "SP",
+      "cep": "44935348"
+    },
+    "sintomas_relatados": [
+      "Fadiga",
+      "Dispneia",
+      "Diarreia",
+      "Febre",
+      "Manchas na Pele"
+    ],
+    "temperatura_corporal": 38.1,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Dolorum tenetur amet odio repudiandae aliquid ex consectetur voluptatem cum ipsam provident natus beatae."
+  },
+  {
+    "cpf_paciente": "980.841.241-61",
+    "nome_completo": "Ana Carolina Freitas",
+    "data_nascimento": {
+      "$date": "1953-09-02T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-01-28T16:53:55.308168Z"
+    },
+    "dados_demograficos": {
+      "idade": 72,
+      "genero": "Masculino",
+      "ocupacao": "Enfermeiro"
+    },
+    "endereco": {
+      "logradouro": "Sítio de Casa Grande",
+      "numero": "4626",
+      "bairro": "Mooca",
+      "cidade": "Osasco",
+      "uf": "SP",
+      "cep": "20450-533"
+    },
+    "sintomas_relatados": [
+      "Dor de Cabeca",
+      "Tosse",
+      "Dor no Corpo",
+      "Tosse Seca",
+      "Fadiga"
+    ],
+    "temperatura_corporal": 36.5,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Asma",
+      "Hipertensao"
+    ],
+    "resultado_exame": "Aguardando",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Explicabo nam soluta voluptate quibusdam unde dolores cum."
+  },
+  {
+    "cpf_paciente": "005.242.786-28",
+    "nome_completo": "Amanda Cavalcanti",
+    "data_nascimento": {
+      "$date": "1957-06-25T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-11T19:53:55.308291Z"
+    },
+    "dados_demograficos": {
+      "idade": 68,
+      "genero": "Feminino",
+      "ocupacao": "Professor"
+    },
+    "endereco": {
+      "logradouro": "Loteamento de Viana",
+      "numero": "2452",
+      "bairro": "Centro",
+      "cidade": "Osasco",
+      "uf": "SP",
+      "cep": "34216-073"
+    },
+    "sintomas_relatados": [
+      "Dor de Garganta",
+      "Coriza",
+      "Dor de Cabeca"
+    ],
+    "temperatura_corporal": 38.3,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Manaus"
+      ]
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Repellendus itaque esse recusandae dolorem ad deserunt eveniet sint vitae."
+  },
+  {
+    "cpf_paciente": "586.923.226-01",
+    "nome_completo": "Dr. Vitor Gabriel Farias",
+    "data_nascimento": {
+      "$date": "1971-05-17T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-05-18T14:53:55.308442Z"
+    },
+    "dados_demograficos": {
+      "idade": 55,
+      "genero": "Outro",
+      "ocupacao": "Aposentado"
+    },
+    "endereco": {
+      "logradouro": "Condomínio da Luz",
+      "numero": "6755",
+      "bairro": "Mooca",
+      "cidade": "Osasco",
+      "uf": "SP",
+      "cep": "94019655"
+    },
+    "sintomas_relatados": [
+      "Febre",
+      "Dor de Cabeca"
+    ],
+    "temperatura_corporal": 36.3,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Rio de Janeiro",
+        "Manaus",
+        "Lisboa"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Diabetes",
+      "Asma"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Non maiores harum nemo ducimus provident a unde modi quaerat quia perferendis facilis."
+  },
+  {
+    "cpf_paciente": "414.586.850-12",
+    "nome_completo": "Luísa Pinto",
+    "data_nascimento": {
+      "$date": "1942-11-28T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-05-07T11:53:55.308588Z"
+    },
+    "dados_demograficos": {
+      "idade": 83,
+      "genero": "Masculino",
+      "ocupacao": "Estudante"
+    },
+    "endereco": {
+      "logradouro": "Viaduto Josué Silveira",
+      "numero": "4359",
+      "bairro": "Centro",
+      "cidade": "Sao Paulo",
+      "uf": "SP",
+      "cep": "84656-482"
+    },
+    "sintomas_relatados": [
+      "Fadiga",
+      "Perda de Olfato",
+      "Coriza",
+      "Dor no Corpo"
+    ],
+    "temperatura_corporal": 38.4,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Buenos Aires",
+        "Recife"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Hipertensao",
+      "Gestante"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "In velit perspiciatis temporibus nulla error molestias a enim inventore."
+  },
+  {
+    "cpf_paciente": "835.615.951-20",
+    "nome_completo": "Luna Martins",
+    "data_nascimento": {
+      "$date": "2012-04-27T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-18T10:53:55.308734Z"
+    },
+    "dados_demograficos": {
+      "idade": 14,
+      "genero": "Outro",
+      "ocupacao": "Analista"
+    },
+    "endereco": {
+      "logradouro": "Praia Paulo Moraes",
+      "numero": "6701",
+      "bairro": "Tatuape",
+      "cidade": "Santo Andre",
+      "uf": "SP",
+      "cep": "21489-513"
+    },
+    "sintomas_relatados": [
+      "Dispneia",
+      "Dor de Garganta",
+      "Tosse Seca",
+      "Perda de Paladar"
+    ],
+    "temperatura_corporal": 38.8,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Salvador",
+        "Lisboa",
+        "Manaus"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Asma"
+    ],
+    "resultado_exame": "Aguardando",
+    "nivel_gravidade_risco": 1,
+    "observacoes_medicas": "Dolore dicta ad doloribus labore sed asperiores impedit occaecati deserunt possimus."
+  },
+  {
+    "cpf_paciente": "995.777.387-96",
+    "nome_completo": "Isabelly Casa Grande",
+    "data_nascimento": {
+      "$date": "2000-09-01T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-08T20:53:55.308926Z"
+    },
+    "dados_demograficos": {
+      "idade": 25,
+      "genero": "Masculino",
+      "ocupacao": "Analista"
+    },
+    "endereco": {
+      "logradouro": "Vila de Abreu",
+      "numero": "1399",
+      "bairro": "Santana",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "cep": "63287083"
+    },
+    "sintomas_relatados": [
+      "Falta de Ar",
+      "Nausea",
+      "Tosse",
+      "Dispneia"
+    ],
+    "temperatura_corporal": 38.7,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Recife",
+        "Rio de Janeiro",
+        "Salvador"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Cardiopatia",
+      "Imunossupressao"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Itaque reiciendis pariatur voluptates nisi veniam tempora nostrum quaerat."
+  },
+  {
+    "cpf_paciente": "176.936.763-25",
+    "nome_completo": "Melissa Castro",
+    "data_nascimento": {
+      "$date": "2002-01-31T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-05-02T23:53:55.309059Z"
+    },
+    "dados_demograficos": {
+      "idade": 24,
+      "genero": "Feminino",
+      "ocupacao": "Aposentado"
+    },
+    "endereco": {
+      "logradouro": "Recanto de Machado",
+      "numero": "1756",
+      "bairro": "Campo Belo",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "cep": "34873-471"
+    },
+    "sintomas_relatados": [
+      "Fadiga",
+      "Manchas na Pele",
+      "Perda de Olfato"
+    ],
+    "temperatura_corporal": 36.3,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Brasilia",
+        "Manaus",
+        "Rio de Janeiro"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Diabetes"
+    ],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Doloremque excepturi tempora aspernatur corrupti fugit corrupti distinctio impedit ex iure."
+  },
+  {
+    "cpf_paciente": "868.727.743-12",
+    "nome_completo": "Otto Gomes",
+    "data_nascimento": {
+      "$date": "1941-11-10T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-02T23:53:55.309179Z"
+    },
+    "dados_demograficos": {
+      "idade": 84,
+      "genero": "Outro",
+      "ocupacao": "Aposentado"
+    },
+    "endereco": {
+      "logradouro": "Vila de Almeida",
+      "numero": "8550",
+      "bairro": "Itaquera",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "cep": "70546-688"
+    },
+    "sintomas_relatados": [
+      "Fadiga",
+      "Diarreia",
+      "Tosse Seca",
+      "Coriza",
+      "Tosse"
+    ],
+    "temperatura_corporal": 36.8,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Gestante",
+      "Imunossupressao",
+      "Asma"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Tempore laborum earum laborum harum pariatur reiciendis quam saepe ullam voluptatem modi tenetur nihil optio assumenda."
+  },
+  {
+    "cpf_paciente": "223.623.166-02",
+    "nome_completo": "Ravi Cirino",
+    "data_nascimento": {
+      "$date": "1991-09-20T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-09T02:53:55.309270Z"
+    },
+    "dados_demograficos": {
+      "idade": 34,
+      "genero": "Nao informado",
+      "ocupacao": "Comerciante"
+    },
+    "endereco": {
+      "logradouro": "Jardim Garcia",
+      "numero": "1030",
+      "bairro": "Mooca",
+      "cidade": "Santo Andre",
+      "uf": "SP",
+      "cep": "37556-464"
+    },
+    "sintomas_relatados": [
+      "Nausea"
+    ],
+    "temperatura_corporal": 37.4,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Hipertensao",
+      "Asma"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Iusto quibusdam amet veritatis dolore architecto vero aliquam."
+  },
+  {
+    "cpf_paciente": "688.937.346-48",
+    "nome_completo": "Guilherme Almeida",
+    "data_nascimento": {
+      "$date": "1937-08-10T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-20T19:53:55.309374Z"
+    },
+    "dados_demograficos": {
+      "idade": 88,
+      "genero": "Nao informado",
+      "ocupacao": "Enfermeiro"
+    },
+    "endereco": {
+      "logradouro": "Distrito de da Costa",
+      "numero": "6634",
+      "bairro": "Pinheiros",
+      "cidade": "Santo Andre",
+      "uf": "SP",
+      "cep": "71937452"
+    },
+    "sintomas_relatados": [
+      "Nausea",
+      "Febre",
+      "Manchas na Pele",
+      "Dispneia",
+      "Perda de Paladar"
+    ],
+    "temperatura_corporal": 39.9,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Diabetes",
+      "Asma",
+      "Imunossupressao"
+    ],
+    "resultado_exame": "Aguardando",
+    "nivel_gravidade_risco": 5,
+    "observacoes_medicas": "Non quibusdam beatae reprehenderit vitae autem ad est perspiciatis vero id quaerat asperiores porro occaecati aut."
+  },
+  {
+    "cpf_paciente": "720.465.375-05",
+    "nome_completo": "Bárbara Vieira",
+    "data_nascimento": {
+      "$date": "1974-06-06T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-08T07:53:55.309484Z"
+    },
+    "dados_demograficos": {
+      "idade": 51,
+      "genero": "Outro",
+      "ocupacao": "Aposentado"
+    },
+    "endereco": {
+      "logradouro": "Área de Ferreira",
+      "numero": "6916",
+      "bairro": "Santana",
+      "cidade": "Sao Paulo",
+      "uf": "SP",
+      "cep": "51850-671"
+    },
+    "sintomas_relatados": [
+      "Dor de Garganta",
+      "Febre",
+      "Perda de Paladar",
+      "Dispneia",
+      "Nausea"
+    ],
+    "temperatura_corporal": 37.8,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Brasilia",
+        "Rio de Janeiro",
+        "Recife"
+      ]
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 1,
+    "observacoes_medicas": "Vero odio repudiandae provident ipsa quasi vitae earum repellat modi laboriosam ipsa quasi."
+  },
+  {
+    "cpf_paciente": "092.327.193-71",
+    "nome_completo": "Sr. Caio da Mota",
+    "data_nascimento": {
+      "$date": "1969-11-30T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-22T21:53:55.309576Z"
+    },
+    "dados_demograficos": {
+      "idade": 56,
+      "genero": "Outro",
+      "ocupacao": "Aposentado"
+    },
+    "endereco": {
+      "logradouro": "Feira Maria Fernanda Nunes",
+      "numero": "6053",
+      "bairro": "Pinheiros",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "cep": "50752-735"
+    },
+    "sintomas_relatados": [
+      "Falta de Ar",
+      "Tosse Seca"
+    ],
+    "temperatura_corporal": 38.4,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Buenos Aires",
+        "Rio de Janeiro",
+        "Salvador"
+      ]
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Nao Realizado",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Excepturi sunt praesentium eius ab veniam assumenda quam laborum quidem porro."
+  },
+  {
+    "cpf_paciente": "931.491.905-68",
+    "nome_completo": "Sra. Melissa Vieira",
+    "data_nascimento": {
+      "$date": "2021-04-17T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-14T06:53:55.309702Z"
+    },
+    "dados_demograficos": {
+      "idade": 5,
+      "genero": "Outro",
+      "ocupacao": "Professor"
+    },
+    "endereco": {
+      "logradouro": "Chácara da Rocha",
+      "numero": "8299",
+      "bairro": "Tatuape",
+      "cidade": "Sao Paulo",
+      "uf": "SP",
+      "cep": "63495788"
+    },
+    "sintomas_relatados": [
+      "Tosse Seca",
+      "Dispneia",
+      "Febre"
+    ],
+    "temperatura_corporal": 39.6,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Imunossupressao",
+      "Cardiopatia"
+    ],
+    "resultado_exame": "Nao Realizado",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Incidunt quia ex praesentium earum dolorum blanditiis deserunt blanditiis modi quis delectus."
+  },
+  {
+    "cpf_paciente": "498.776.945-06",
+    "nome_completo": "Sra. Kamilly Silveira",
+    "data_nascimento": {
+      "$date": "1962-11-01T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-01T12:53:55.309840Z"
+    },
+    "dados_demograficos": {
+      "idade": 63,
+      "genero": "Feminino",
+      "ocupacao": "Enfermeiro"
+    },
+    "endereco": {
+      "logradouro": "Rua de Peixoto",
+      "numero": "7395",
+      "bairro": "Mooca",
+      "cidade": "Santo Andre",
+      "uf": "SP",
+      "cep": "13435-240"
+    },
+    "sintomas_relatados": [
+      "Tosse Seca",
+      "Perda de Paladar",
+      "Dor no Corpo",
+      "Falta de Ar"
+    ],
+    "temperatura_corporal": 38.2,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Manaus",
+        "Recife",
+        "Rio de Janeiro"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Gestante",
+      "Hipertensao",
+      "Cardiopatia"
+    ],
+    "resultado_exame": "Aguardando",
+    "nivel_gravidade_risco": 5,
+    "observacoes_medicas": "Consectetur aliquid amet eos velit odit quidem aut accusamus eligendi laboriosam exercitationem vitae dolorum similique."
+  },
+  {
+    "cpf_paciente": "480.831.367-78",
+    "nome_completo": "Murilo Mendonça",
+    "data_nascimento": {
+      "$date": "1948-11-29T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-11T12:53:55.309971Z"
+    },
+    "dados_demograficos": {
+      "idade": 77,
+      "genero": "Nao informado",
+      "ocupacao": "Analista"
+    },
+    "endereco": {
+      "logradouro": "Travessa Pires",
+      "numero": "8051",
+      "bairro": "Itaquera",
+      "cidade": "Sao Paulo",
+      "uf": "SP",
+      "cep": "22941318"
+    },
+    "sintomas_relatados": [
+      "Diarreia",
+      "Dor no Corpo",
+      "Tosse",
+      "Coriza"
+    ],
+    "temperatura_corporal": 35.9,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Asma"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Non ratione dolorem minima ipsum ipsam similique voluptatibus esse numquam non qui veniam."
+  },
+  {
+    "cpf_paciente": "856.855.744-95",
+    "nome_completo": "Hadassa da Luz",
+    "data_nascimento": {
+      "$date": "1961-08-31T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-19T12:53:55.310062Z"
+    },
+    "dados_demograficos": {
+      "idade": 64,
+      "genero": "Feminino",
+      "ocupacao": "Analista"
+    },
+    "endereco": {
+      "logradouro": "Chácara de Castro",
+      "numero": "3165",
+      "bairro": "Tatuape",
+      "cidade": "Sao Paulo",
+      "uf": "SP",
+      "cep": "28120679"
+    },
+    "sintomas_relatados": [
+      "Perda de Paladar",
+      "Nausea"
+    ],
+    "temperatura_corporal": 39.1,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Asma"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Eos doloremque provident praesentium iste porro unde ratione numquam optio ut incidunt molestias officia."
+  },
+  {
+    "cpf_paciente": "524.082.400-26",
+    "nome_completo": "Brayan Araújo",
+    "data_nascimento": {
+      "$date": "1969-07-15T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-12T10:53:55.310186Z"
+    },
+    "dados_demograficos": {
+      "idade": 56,
+      "genero": "Masculino",
+      "ocupacao": "Analista"
+    },
+    "endereco": {
+      "logradouro": "Lagoa Peixoto",
+      "numero": "8052",
+      "bairro": "Vila Mariana",
+      "cidade": "Sao Paulo",
+      "uf": "SP",
+      "cep": "71746-488"
+    },
+    "sintomas_relatados": [
+      "Fadiga",
+      "Perda de Olfato"
+    ],
+    "temperatura_corporal": 38.3,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Manaus",
+        "Lisboa"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Asma",
+      "Imunossupressao",
+      "Gestante"
+    ],
+    "resultado_exame": "Aguardando",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Ipsa nisi suscipit quasi nobis ad dolorem perferendis similique nesciunt accusantium quisquam reprehenderit nemo."
+  },
+  {
+    "cpf_paciente": "229.413.186-07",
+    "nome_completo": "Stella Rezende",
+    "data_nascimento": {
+      "$date": "1957-03-24T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-05T00:53:55.310331Z"
+    },
+    "dados_demograficos": {
+      "idade": 69,
+      "genero": "Masculino",
+      "ocupacao": "Aposentado"
+    },
+    "endereco": {
+      "logradouro": "Ladeira Luiz Miguel Pacheco",
+      "numero": "8571",
+      "bairro": "Campo Belo",
+      "cidade": "Santo Andre",
+      "uf": "SP",
+      "cep": "71756-551"
+    },
+    "sintomas_relatados": [
+      "Tosse",
+      "Febre",
+      "Dor de Cabeca"
+    ],
+    "temperatura_corporal": 39.9,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Diabetes",
+      "Gestante",
+      "Cardiopatia"
+    ],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Ex possimus enim veniam repellendus mollitia iste et eum."
+  },
+  {
+    "cpf_paciente": "334.123.281-89",
+    "nome_completo": "Agatha Ribeiro",
+    "data_nascimento": {
+      "$date": "1988-05-23T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-05-01T19:53:55.310474Z"
+    },
+    "dados_demograficos": {
+      "idade": 37,
+      "genero": "Nao informado",
+      "ocupacao": "Comerciante"
+    },
+    "endereco": {
+      "logradouro": "Quadra de Jesus",
+      "numero": "9739",
+      "bairro": "Itaquera",
+      "cidade": "Osasco",
+      "uf": "SP",
+      "cep": "38597703"
+    },
+    "sintomas_relatados": [
+      "Diarreia",
+      "Dispneia",
+      "Perda de Paladar"
+    ],
+    "temperatura_corporal": 35.7,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Buenos Aires",
+        "Recife"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Imunossupressao",
+      "Gestante"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Molestias unde ipsa praesentium commodi voluptate non dolores culpa mollitia mollitia."
+  },
+  {
+    "cpf_paciente": "421.024.994-72",
+    "nome_completo": "Danilo Martins",
+    "data_nascimento": {
+      "$date": "1946-01-26T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-26T16:53:55.310615Z"
+    },
+    "dados_demograficos": {
+      "idade": 80,
+      "genero": "Nao informado",
+      "ocupacao": "Analista"
+    },
+    "endereco": {
+      "logradouro": "Via Cassiano",
+      "numero": "4992",
+      "bairro": "Campo Belo",
+      "cidade": "Osasco",
+      "uf": "SP",
+      "cep": "48467-737"
+    },
+    "sintomas_relatados": [
+      "Tosse Seca",
+      "Falta de Ar",
+      "Fadiga",
+      "Dor de Cabeca"
+    ],
+    "temperatura_corporal": 37.9,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Manaus",
+        "Rio de Janeiro"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Cardiopatia"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Corporis deleniti nobis quia consequatur architecto quo sequi excepturi ratione eaque a quas saepe neque."
+  },
+  {
+    "cpf_paciente": "990.490.278-06",
+    "nome_completo": "Clarice Machado",
+    "data_nascimento": {
+      "$date": "2023-03-15T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-27T05:53:55.310763Z"
+    },
+    "dados_demograficos": {
+      "idade": 3,
+      "genero": "Outro",
+      "ocupacao": "Motorista"
+    },
+    "endereco": {
+      "logradouro": "Recanto de Ferreira",
+      "numero": "9600",
+      "bairro": "Campo Belo",
+      "cidade": "Santo Andre",
+      "uf": "SP",
+      "cep": "88675-339"
+    },
+    "sintomas_relatados": [
+      "Febre",
+      "Perda de Paladar",
+      "Nausea",
+      "Dor no Corpo",
+      "Dispneia"
+    ],
+    "temperatura_corporal": 40.2,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Recife",
+        "Manaus"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Diabetes",
+      "Gestante"
+    ],
+    "resultado_exame": "Nao Realizado",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Doloremque quod aliquam quia provident repellat harum optio reprehenderit voluptatem libero alias magnam."
+  },
+  {
+    "cpf_paciente": "680.715.451-80",
+    "nome_completo": "Sr. Pedro Lucas Brito",
+    "data_nascimento": {
+      "$date": "2013-09-16T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-12T07:53:55.310871Z"
+    },
+    "dados_demograficos": {
+      "idade": 12,
+      "genero": "Feminino",
+      "ocupacao": "Analista"
+    },
+    "endereco": {
+      "logradouro": "Quadra de Albuquerque",
+      "numero": "8899",
+      "bairro": "Itaquera",
+      "cidade": "Santo Andre",
+      "uf": "SP",
+      "cep": "62174596"
+    },
+    "sintomas_relatados": [
+      "Dor no Corpo",
+      "Falta de Ar",
+      "Tosse Seca"
+    ],
+    "temperatura_corporal": 35.8,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Asma"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Sequi sequi similique fugit et quaerat quis sit."
+  },
+  {
+    "cpf_paciente": "710.932.480-09",
+    "nome_completo": "Ana Lívia da Costa",
+    "data_nascimento": {
+      "$date": "1938-04-09T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-12T06:53:55.310966Z"
+    },
+    "dados_demograficos": {
+      "idade": 88,
+      "genero": "Feminino",
+      "ocupacao": "Motorista"
+    },
+    "endereco": {
+      "logradouro": "Viela de da Paz",
+      "numero": "1868",
+      "bairro": "Itaquera",
+      "cidade": "Sao Paulo",
+      "uf": "SP",
+      "cep": "16117240"
+    },
+    "sintomas_relatados": [
+      "Dor no Corpo",
+      "Dispneia",
+      "Manchas na Pele",
+      "Coriza",
+      "Falta de Ar"
+    ],
+    "temperatura_corporal": 38.6,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Diabetes",
+      "Hipertensao",
+      "Asma"
+    ],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 5,
+    "observacoes_medicas": "Eveniet animi facere inventore doloribus illum placeat."
+  },
+  {
+    "cpf_paciente": "378.263.982-07",
+    "nome_completo": "Erick Barros",
+    "data_nascimento": {
+      "$date": "1957-11-21T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-01-31T17:53:55.311061Z"
+    },
+    "dados_demograficos": {
+      "idade": 68,
+      "genero": "Outro",
+      "ocupacao": "Aposentado"
+    },
+    "endereco": {
+      "logradouro": "Parque de Pinto",
+      "numero": "6808",
+      "bairro": "Tatuape",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "cep": "79237474"
+    },
+    "sintomas_relatados": [
+      "Coriza",
+      "Nausea"
+    ],
+    "temperatura_corporal": 36.8,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Imunossupressao",
+      "Asma"
+    ],
+    "resultado_exame": "Aguardando",
+    "nivel_gravidade_risco": 5,
+    "observacoes_medicas": "Tempore iure enim molestias asperiores veniam voluptates."
+  },
+  {
+    "cpf_paciente": "875.588.675-25",
+    "nome_completo": "Mariana Sales",
+    "data_nascimento": {
+      "$date": "1974-02-06T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-01-30T13:53:55.311151Z"
+    },
+    "dados_demograficos": {
+      "idade": 52,
+      "genero": "Masculino",
+      "ocupacao": "Estudante"
+    },
+    "endereco": {
+      "logradouro": "Quadra Ana Julia Costa",
+      "numero": "6284",
+      "bairro": "Mooca",
+      "cidade": "Santo Andre",
+      "uf": "SP",
+      "cep": "71369-594"
+    },
+    "sintomas_relatados": [
+      "Dor de Cabeca"
+    ],
+    "temperatura_corporal": 35.7,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Imunossupressao",
+      "Gestante"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 1,
+    "observacoes_medicas": "Accusantium rerum id ab sint quod voluptate tenetur quia rerum temporibus."
+  },
+  {
+    "cpf_paciente": "517.187.026-80",
+    "nome_completo": "Maria Câmara",
+    "data_nascimento": {
+      "$date": "1964-09-14T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-01-29T23:53:55.311244Z"
+    },
+    "dados_demograficos": {
+      "idade": 61,
+      "genero": "Masculino",
+      "ocupacao": "Professor"
+    },
+    "endereco": {
+      "logradouro": "Estrada de Pinto",
+      "numero": "7702",
+      "bairro": "Santana",
+      "cidade": "Osasco",
+      "uf": "SP",
+      "cep": "21047-095"
+    },
+    "sintomas_relatados": [
+      "Nausea",
+      "Manchas na Pele",
+      "Perda de Paladar",
+      "Diarreia"
+    ],
+    "temperatura_corporal": 38.5,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Buenos Aires",
+        "Rio de Janeiro"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Cardiopatia"
+    ],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 5,
+    "observacoes_medicas": "At eos quibusdam cupiditate consequatur molestiae voluptas minus totam."
+  },
+  {
+    "cpf_paciente": "316.117.240-07",
+    "nome_completo": "Rodrigo da Rocha",
+    "data_nascimento": {
+      "$date": "1955-10-12T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-05-16T09:53:55.311340Z"
+    },
+    "dados_demograficos": {
+      "idade": 70,
+      "genero": "Feminino",
+      "ocupacao": "Enfermeiro"
+    },
+    "endereco": {
+      "logradouro": "Loteamento de Camargo",
+      "numero": "5883",
+      "bairro": "Tatuape",
+      "cidade": "Santo Andre",
+      "uf": "SP",
+      "cep": "12368-516"
+    },
+    "sintomas_relatados": [
+      "Diarreia",
+      "Falta de Ar",
+      "Dor de Garganta"
+    ],
+    "temperatura_corporal": 36.2,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Asma",
+      "Cardiopatia",
+      "Diabetes"
+    ],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Eaque commodi fuga quibusdam ea fugit odit."
+  },
+  {
+    "cpf_paciente": "379.237.474-90",
+    "nome_completo": "Igor Melo",
+    "data_nascimento": {
+      "$date": "1983-12-11T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-25T19:53:55.311475Z"
+    },
+    "dados_demograficos": {
+      "idade": 42,
+      "genero": "Nao informado",
+      "ocupacao": "Enfermeiro"
+    },
+    "endereco": {
+      "logradouro": "Vale Novais",
+      "numero": "8965",
+      "bairro": "Pinheiros",
+      "cidade": "Sao Paulo",
+      "uf": "SP",
+      "cep": "93174-612"
+    },
+    "sintomas_relatados": [
+      "Perda de Paladar",
+      "Dispneia",
+      "Falta de Ar",
+      "Tosse",
+      "Nausea"
+    ],
+    "temperatura_corporal": 37.6,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Diabetes"
+    ],
+    "resultado_exame": "Aguardando",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Veniam esse laudantium atque suscipit consequatur iste."
+  },
+  {
+    "cpf_paciente": "136.959.440-21",
+    "nome_completo": "Dra. Ágatha Leão",
+    "data_nascimento": {
+      "$date": "2024-08-21T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-03T22:53:55.311598Z"
+    },
+    "dados_demograficos": {
+      "idade": 1,
+      "genero": "Nao informado",
+      "ocupacao": "Enfermeiro"
+    },
+    "endereco": {
+      "logradouro": "Distrito de Leão",
+      "numero": "142",
+      "bairro": "Centro",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "cep": "79640537"
+    },
+    "sintomas_relatados": [
+      "Dispneia",
+      "Dor de Cabeca",
+      "Falta de Ar"
+    ],
+    "temperatura_corporal": 39.1,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Gestante",
+      "Asma",
+      "Cardiopatia"
+    ],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Veritatis sequi aut placeat molestias voluptate facere id deleniti commodi sed iste optio."
+  },
+  {
+    "cpf_paciente": "210.470.952-03",
+    "nome_completo": "Alícia Aragão",
+    "data_nascimento": {
+      "$date": "2020-09-20T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-05-10T10:53:55.311734Z"
+    },
+    "dados_demograficos": {
+      "idade": 5,
+      "genero": "Outro",
+      "ocupacao": "Analista"
+    },
+    "endereco": {
+      "logradouro": "Feira José Viana",
+      "numero": "6817",
+      "bairro": "Pinheiros",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "cep": "18393352"
+    },
+    "sintomas_relatados": [
+      "Manchas na Pele",
+      "Perda de Olfato",
+      "Fadiga"
+    ],
+    "temperatura_corporal": 36.1,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Hipertensao",
+      "Gestante"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "A similique corporis consectetur dolorum cupiditate optio ad accusamus ratione dolores eum cupiditate amet qui minima."
+  },
+  {
+    "cpf_paciente": "517.123.685-24",
+    "nome_completo": "Melissa Vasconcelos",
+    "data_nascimento": {
+      "$date": "1942-01-13T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-05-10T07:53:55.311829Z"
+    },
+    "dados_demograficos": {
+      "idade": 84,
+      "genero": "Feminino",
+      "ocupacao": "Enfermeiro"
+    },
+    "endereco": {
+      "logradouro": "Rodovia Henrique Machado",
+      "numero": "8801",
+      "bairro": "Vila Mariana",
+      "cidade": "Santo Andre",
+      "uf": "SP",
+      "cep": "90847007"
+    },
+    "sintomas_relatados": [
+      "Perda de Olfato",
+      "Dor no Corpo",
+      "Dor de Garganta",
+      "Manchas na Pele",
+      "Dor de Cabeca"
+    ],
+    "temperatura_corporal": 37.3,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Asma"
+    ],
+    "resultado_exame": "Nao Realizado",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Incidunt autem quae ipsam tempore eum corporis commodi numquam nesciunt quae fugit nisi."
+  },
+  {
+    "cpf_paciente": "593.174.612-98",
+    "nome_completo": "Sofia Pereira",
+    "data_nascimento": {
+      "$date": "1973-07-09T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-05-16T18:53:55.311973Z"
+    },
+    "dados_demograficos": {
+      "idade": 52,
+      "genero": "Outro",
+      "ocupacao": "Comerciante"
+    },
+    "endereco": {
+      "logradouro": "Colônia Ian Rezende",
+      "numero": "1912",
+      "bairro": "Vila Mariana",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "cep": "67365766"
+    },
+    "sintomas_relatados": [
+      "Dispneia",
+      "Perda de Paladar",
+      "Falta de Ar"
+    ],
+    "temperatura_corporal": 39.8,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Diabetes",
+      "Hipertensao"
+    ],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 5,
+    "observacoes_medicas": "Est est ducimus veritatis porro labore at assumenda."
+  },
+  {
+    "cpf_paciente": "617.964.053-02",
+    "nome_completo": "Marcelo Cardoso",
+    "data_nascimento": {
+      "$date": "1992-02-29T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-26T05:53:55.312107Z"
+    },
+    "dados_demograficos": {
+      "idade": 34,
+      "genero": "Masculino",
+      "ocupacao": "Aposentado"
+    },
+    "endereco": {
+      "logradouro": "Avenida de Pastor",
+      "numero": "5952",
+      "bairro": "Vila Mariana",
+      "cidade": "Osasco",
+      "uf": "SP",
+      "cep": "16560-494"
+    },
+    "sintomas_relatados": [
+      "Perda de Paladar",
+      "Coriza"
+    ],
+    "temperatura_corporal": 38.1,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Gestante",
+      "Imunossupressao"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Aut magni culpa laboriosam sed expedita nam beatae eius dolorem inventore natus."
+  },
+  {
+    "cpf_paciente": "900.532.931-93",
+    "nome_completo": "Amanda Pereira",
+    "data_nascimento": {
+      "$date": "2018-01-01T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-04T02:53:55.312243Z"
+    },
+    "dados_demograficos": {
+      "idade": 8,
+      "genero": "Masculino",
+      "ocupacao": "Estudante"
+    },
+    "endereco": {
+      "logradouro": "Vila de da Mata",
+      "numero": "3548",
+      "bairro": "Mooca",
+      "cidade": "Osasco",
+      "uf": "SP",
+      "cep": "24455022"
+    },
+    "sintomas_relatados": [
+      "Febre",
+      "Perda de Paladar",
+      "Dor de Cabeca"
+    ],
+    "temperatura_corporal": 39.2,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Diabetes"
+    ],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 5,
+    "observacoes_medicas": "Omnis architecto qui voluptas at minus fugiat iste culpa est eveniet velit nisi sunt culpa."
+  },
+  {
+    "cpf_paciente": "539.502.402-68",
+    "nome_completo": "Bruno da Mata",
+    "data_nascimento": {
+      "$date": "2017-06-21T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-16T06:53:55.312384Z"
+    },
+    "dados_demograficos": {
+      "idade": 8,
+      "genero": "Feminino",
+      "ocupacao": "Analista"
+    },
+    "endereco": {
+      "logradouro": "Viaduto Laís Mendonça",
+      "numero": "1051",
+      "bairro": "Itaquera",
+      "cidade": "Santo Andre",
+      "uf": "SP",
+      "cep": "64381-561"
+    },
+    "sintomas_relatados": [
+      "Febre",
+      "Dor de Cabeca",
+      "Tosse",
+      "Manchas na Pele",
+      "Dor de Garganta"
+    ],
+    "temperatura_corporal": 39.2,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Hipertensao",
+      "Diabetes"
+    ],
+    "resultado_exame": "Aguardando",
+    "nivel_gravidade_risco": 1,
+    "observacoes_medicas": "Perspiciatis nihil minima est dolore voluptates amet dignissimos veniam quisquam quisquam."
+  },
+  {
+    "cpf_paciente": "847.007.661-23",
+    "nome_completo": "Sr. André Monteiro",
+    "data_nascimento": {
+      "$date": "1972-10-11T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-19T21:53:55.312525Z"
+    },
+    "dados_demograficos": {
+      "idade": 53,
+      "genero": "Nao informado",
+      "ocupacao": "Professor"
+    },
+    "endereco": {
+      "logradouro": "Praça de Cavalcanti",
+      "numero": "1333",
+      "bairro": "Tatuape",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "cep": "68388516"
+    },
+    "sintomas_relatados": [
+      "Dispneia",
+      "Tosse Seca",
+      "Coriza",
+      "Dor de Garganta",
+      "Fadiga"
+    ],
+    "temperatura_corporal": 36.2,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Aguardando",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Ipsa itaque aspernatur est inventore illo odit."
+  },
+  {
+    "cpf_paciente": "611.836.736-12",
+    "nome_completo": "Nathan Almeida",
+    "data_nascimento": {
+      "$date": "1972-10-14T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-08T05:53:55.312618Z"
+    },
+    "dados_demograficos": {
+      "idade": 53,
+      "genero": "Nao informado",
+      "ocupacao": "Comerciante"
+    },
+    "endereco": {
+      "logradouro": "Esplanada Maria Clara Sales",
+      "numero": "1567",
+      "bairro": "Tatuape",
+      "cidade": "Santo Andre",
+      "uf": "SP",
+      "cep": "16136-968"
+    },
+    "sintomas_relatados": [
+      "Dor de Cabeca",
+      "Dispneia"
+    ],
+    "temperatura_corporal": 37.0,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Cardiopatia",
+      "Imunossupressao"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Id est excepturi ex cumque magni beatae magni."
+  },
+  {
+    "cpf_paciente": "528.098.851-09",
+    "nome_completo": "Sr. Isaac Caldeira",
+    "data_nascimento": {
+      "$date": "1980-12-07T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-30T08:53:55.312745Z"
+    },
+    "dados_demograficos": {
+      "idade": 45,
+      "genero": "Nao informado",
+      "ocupacao": "Aposentado"
+    },
+    "endereco": {
+      "logradouro": "Jardim Costa",
+      "numero": "852",
+      "bairro": "Santana",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "cep": "92127799"
+    },
+    "sintomas_relatados": [
+      "Dor no Corpo",
+      "Tosse",
+      "Falta de Ar"
+    ],
+    "temperatura_corporal": 37.0,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Brasilia"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Diabetes",
+      "Gestante",
+      "Imunossupressao"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Perspiciatis sunt officia voluptates eum voluptas et ipsam iusto occaecati recusandae nihil explicabo asperiores."
+  },
+  {
+    "cpf_paciente": "493.689.980-19",
+    "nome_completo": "Ana Carolina Araújo",
+    "data_nascimento": {
+      "$date": "1996-03-24T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-04T22:53:55.312848Z"
+    },
+    "dados_demograficos": {
+      "idade": 30,
+      "genero": "Outro",
+      "ocupacao": "Professor"
+    },
+    "endereco": {
+      "logradouro": "Lago Eduardo Ramos",
+      "numero": "2965",
+      "bairro": "Santana",
+      "cidade": "Osasco",
+      "uf": "SP",
+      "cep": "99867980"
+    },
+    "sintomas_relatados": [
+      "Fadiga",
+      "Tosse",
+      "Falta de Ar",
+      "Coriza",
+      "Perda de Olfato"
+    ],
+    "temperatura_corporal": 39.9,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Aguardando",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Tenetur nemo deleniti non magnam vero ipsum repellat saepe voluptatem assumenda officia aliquam provident."
+  },
+  {
+    "cpf_paciente": "675.254.599-59",
+    "nome_completo": "Stephany Pimenta",
+    "data_nascimento": {
+      "$date": "1993-03-10T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-05-11T18:53:55.312982Z"
+    },
+    "dados_demograficos": {
+      "idade": 33,
+      "genero": "Masculino",
+      "ocupacao": "Motorista"
+    },
+    "endereco": {
+      "logradouro": "Núcleo Freitas",
+      "numero": "825",
+      "bairro": "Vila Mariana",
+      "cidade": "Osasco",
+      "uf": "SP",
+      "cep": "66590-515"
+    },
+    "sintomas_relatados": [
+      "Febre",
+      "Tosse",
+      "Diarreia"
+    ],
+    "temperatura_corporal": 37.6,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Manaus",
+        "Brasilia"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Diabetes",
+      "Hipertensao",
+      "Gestante"
+    ],
+    "resultado_exame": "Aguardando",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Nam harum dolorum sed vitae nobis corrupti aspernatur."
+  },
+  {
+    "cpf_paciente": "978.403.690-81",
+    "nome_completo": "Luiz Fernando das Neves",
+    "data_nascimento": {
+      "$date": "2023-09-14T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-05-21T13:53:55.313111Z"
+    },
+    "dados_demograficos": {
+      "idade": 2,
+      "genero": "Outro",
+      "ocupacao": "Motorista"
+    },
+    "endereco": {
+      "logradouro": "Vila de Ribeiro",
+      "numero": "2258",
+      "bairro": "Santana",
+      "cidade": "Osasco",
+      "uf": "SP",
+      "cep": "29148-652"
+    },
+    "sintomas_relatados": [
+      "Perda de Paladar",
+      "Dor de Cabeca",
+      "Fadiga",
+      "Dor de Garganta"
+    ],
+    "temperatura_corporal": 37.1,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Atque perferendis magni accusantium est veritatis exercitationem quisquam deleniti voluptatum culpa eos ratione magni molestiae."
+  },
+  {
+    "cpf_paciente": "516.060.715-30",
+    "nome_completo": "Lucca Vargas",
+    "data_nascimento": {
+      "$date": "2005-01-17T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-09T06:53:55.313200Z"
+    },
+    "dados_demograficos": {
+      "idade": 21,
+      "genero": "Nao informado",
+      "ocupacao": "Analista"
+    },
+    "endereco": {
+      "logradouro": "Conjunto de Peixoto",
+      "numero": "6853",
+      "bairro": "Santana",
+      "cidade": "Sao Paulo",
+      "uf": "SP",
+      "cep": "22292-706"
+    },
+    "sintomas_relatados": [
+      "Coriza"
+    ],
+    "temperatura_corporal": 37.4,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Hipertensao",
+      "Gestante",
+      "Cardiopatia"
+    ],
+    "resultado_exame": "Aguardando",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Perspiciatis dolores ipsam eligendi quibusdam ipsum modi est repellat iusto rerum facilis."
+  },
+  {
+    "cpf_paciente": "968.164.535-90",
+    "nome_completo": "Nicole Vargas",
+    "data_nascimento": {
+      "$date": "2011-01-07T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-11T14:53:55.313325Z"
+    },
+    "dados_demograficos": {
+      "idade": 15,
+      "genero": "Feminino",
+      "ocupacao": "Estudante"
+    },
+    "endereco": {
+      "logradouro": "Parque Milena Moura",
+      "numero": "1878",
+      "bairro": "Mooca",
+      "cidade": "Osasco",
+      "uf": "SP",
+      "cep": "23924-075"
+    },
+    "sintomas_relatados": [
+      "Tosse",
+      "Manchas na Pele",
+      "Dispneia"
+    ],
+    "temperatura_corporal": 37.2,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Gestante",
+      "Asma",
+      "Diabetes"
+    ],
+    "resultado_exame": "Aguardando",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Vel quae maiores commodi assumenda cum ipsum maiores rerum at tenetur repellendus suscipit ut impedit."
+  },
+  {
+    "cpf_paciente": "127.799.799-33",
+    "nome_completo": "Maria Fernanda da Costa",
+    "data_nascimento": {
+      "$date": "1987-05-05T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-09T23:53:55.313878Z"
+    },
+    "dados_demograficos": {
+      "idade": 39,
+      "genero": "Outro",
+      "ocupacao": "Motorista"
+    },
+    "endereco": {
+      "logradouro": "Chácara Evelyn Câmara",
+      "numero": "7215",
+      "bairro": "Vila Mariana",
+      "cidade": "Santo Andre",
+      "uf": "SP",
+      "cep": "51522047"
+    },
+    "sintomas_relatados": [
+      "Fadiga",
+      "Tosse Seca"
+    ],
+    "temperatura_corporal": 37.6,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Lisboa",
+        "Recife"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Asma"
+    ],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 1,
+    "observacoes_medicas": "Quis iusto nostrum temporibus accusantium dolor corrupti velit non."
+  },
+  {
+    "cpf_paciente": "199.867.980-27",
+    "nome_completo": "João Pedro da Costa",
+    "data_nascimento": {
+      "$date": "1990-12-28T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-25T01:53:55.314059Z"
+    },
+    "dados_demograficos": {
+      "idade": 35,
+      "genero": "Masculino",
+      "ocupacao": "Enfermeiro"
+    },
+    "endereco": {
+      "logradouro": "Condomínio Calebe da Costa",
+      "numero": "9922",
+      "bairro": "Itaquera",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "cep": "97117-980"
+    },
+    "sintomas_relatados": [
+      "Febre",
+      "Dor no Corpo",
+      "Dor de Garganta",
+      "Tosse Seca",
+      "Dor de Cabeca"
+    ],
+    "temperatura_corporal": 36.2,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Cardiopatia",
+      "Diabetes",
+      "Imunossupressao"
+    ],
+    "resultado_exame": "Aguardando",
+    "nivel_gravidade_risco": 1,
+    "observacoes_medicas": "Maiores doloribus corporis inventore nostrum dolores impedit optio assumenda voluptate architecto minima magni voluptates mollitia hic."
+  },
+  {
+    "cpf_paciente": "203.778.892-45",
+    "nome_completo": "Mathias Freitas",
+    "data_nascimento": {
+      "$date": "1997-05-15T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-05T08:53:55.314186Z"
+    },
+    "dados_demograficos": {
+      "idade": 29,
+      "genero": "Outro",
+      "ocupacao": "Comerciante"
+    },
+    "endereco": {
+      "logradouro": "Alameda Eduarda Viana",
+      "numero": "6707",
+      "bairro": "Tatuape",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "cep": "53195205"
+    },
+    "sintomas_relatados": [
+      "Coriza"
+    ],
+    "temperatura_corporal": 35.8,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Nao Realizado",
+    "nivel_gravidade_risco": 1,
+    "observacoes_medicas": "Excepturi odit rerum placeat voluptatem laboriosam delectus consequatur quaerat velit alias dicta ratione suscipit et."
+  },
+  {
+    "cpf_paciente": "546.291.486-55",
+    "nome_completo": "Maria Laura Nogueira",
+    "data_nascimento": {
+      "$date": "1975-08-02T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-28T09:53:55.314333Z"
+    },
+    "dados_demograficos": {
+      "idade": 50,
+      "genero": "Masculino",
+      "ocupacao": "Analista"
+    },
+    "endereco": {
+      "logradouro": "Jardim Brayan Sá",
+      "numero": "8634",
+      "bairro": "Vila Mariana",
+      "cidade": "Santo Andre",
+      "uf": "SP",
+      "cep": "45054156"
+    },
+    "sintomas_relatados": [
+      "Tosse Seca",
+      "Dor no Corpo",
+      "Perda de Olfato"
+    ],
+    "temperatura_corporal": 37.9,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Asma",
+      "Gestante",
+      "Hipertensao"
+    ],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Quia tempora harum voluptate libero libero unde maxime reiciendis quas aspernatur nobis reprehenderit."
+  },
+  {
+    "cpf_paciente": "322.141.888-43",
+    "nome_completo": "Lorenzo Caldeira",
+    "data_nascimento": {
+      "$date": "2007-08-16T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-05-16T22:53:55.314474Z"
+    },
+    "dados_demograficos": {
+      "idade": 18,
+      "genero": "Outro",
+      "ocupacao": "Aposentado"
+    },
+    "endereco": {
+      "logradouro": "Largo Ribeiro",
+      "numero": "2157",
+      "bairro": "Campo Belo",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "cep": "47962-757"
+    },
+    "sintomas_relatados": [
+      "Dor no Corpo"
+    ],
+    "temperatura_corporal": 36.3,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Hipertensao",
+      "Gestante"
+    ],
+    "resultado_exame": "Nao Realizado",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Quas tenetur nostrum ipsa odit recusandae animi."
+  },
+  {
+    "cpf_paciente": "738.347.359-06",
+    "nome_completo": "Maria Luiza Fonseca",
+    "data_nascimento": {
+      "$date": "2024-09-24T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-26T05:53:55.314564Z"
+    },
+    "dados_demograficos": {
+      "idade": 1,
+      "genero": "Outro",
+      "ocupacao": "Aposentado"
+    },
+    "endereco": {
+      "logradouro": "Viela de Castro",
+      "numero": "6266",
+      "bairro": "Campo Belo",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "cep": "29702135"
+    },
+    "sintomas_relatados": [
+      "Manchas na Pele",
+      "Tosse",
+      "Nausea",
+      "Coriza",
+      "Febre"
+    ],
+    "temperatura_corporal": 39.4,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Asma",
+      "Hipertensao",
+      "Cardiopatia"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Fugit necessitatibus non perspiciatis veniam fuga quis nemo minus id officiis dolorum."
+  },
+  {
+    "cpf_paciente": "412.478.261-63",
+    "nome_completo": "Francisco Monteiro",
+    "data_nascimento": {
+      "$date": "1948-10-28T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-01-25T12:53:55.314669Z"
+    },
+    "dados_demograficos": {
+      "idade": 77,
+      "genero": "Nao informado",
+      "ocupacao": "Enfermeiro"
+    },
+    "endereco": {
+      "logradouro": "Parque de Novais",
+      "numero": "446",
+      "bairro": "Campo Belo",
+      "cidade": "Sao Paulo",
+      "uf": "SP",
+      "cep": "44739473"
+    },
+    "sintomas_relatados": [
+      "Tosse",
+      "Diarreia",
+      "Dor de Cabeca",
+      "Febre",
+      "Falta de Ar"
+    ],
+    "temperatura_corporal": 37.4,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Asma",
+      "Imunossupressao",
+      "Diabetes"
+    ],
+    "resultado_exame": "Aguardando",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Consequatur asperiores cupiditate quae voluptatum repellat voluptas voluptates pariatur."
+  },
+  {
+    "cpf_paciente": "522.047.277-17",
+    "nome_completo": "Ágatha da Rocha",
+    "data_nascimento": {
+      "$date": "1942-03-23T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-04T19:53:55.314759Z"
+    },
+    "dados_demograficos": {
+      "idade": 84,
+      "genero": "Feminino",
+      "ocupacao": "Professor"
+    },
+    "endereco": {
+      "logradouro": "Esplanada Luiz Fernando Vieira",
+      "numero": "4203",
+      "bairro": "Mooca",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "cep": "83132-370"
+    },
+    "sintomas_relatados": [
+      "Fadiga",
+      "Perda de Paladar",
+      "Tosse Seca"
+    ],
+    "temperatura_corporal": 38.1,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Hipertensao",
+      "Diabetes"
+    ],
+    "resultado_exame": "Nao Realizado",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Mollitia fuga rem mollitia nostrum assumenda est voluptatum quaerat minima quisquam reprehenderit."
+  },
+  {
+    "cpf_paciente": "711.798.089-32",
+    "nome_completo": "Liam Ramos",
+    "data_nascimento": {
+      "$date": "1943-06-04T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-20T21:53:55.314860Z"
+    },
+    "dados_demograficos": {
+      "idade": 82,
+      "genero": "Masculino",
+      "ocupacao": "Enfermeiro"
+    },
+    "endereco": {
+      "logradouro": "Praia Martins",
+      "numero": "7042",
+      "bairro": "Centro",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "cep": "28922-680"
+    },
+    "sintomas_relatados": [
+      "Dor de Garganta",
+      "Perda de Paladar",
+      "Tosse Seca",
+      "Dor de Cabeca",
+      "Fadiga"
+    ],
+    "temperatura_corporal": 37.2,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Manaus",
+        "Salvador",
+        "Rio de Janeiro"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Diabetes",
+      "Gestante"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Maxime esse cum vel dolorem veniam maxime eligendi aspernatur."
+  },
+  {
+    "cpf_paciente": "654.051.531-68",
+    "nome_completo": "Kamilly Cardoso",
+    "data_nascimento": {
+      "$date": "1960-02-07T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-12T01:53:55.314952Z"
+    },
+    "dados_demograficos": {
+      "idade": 66,
+      "genero": "Outro",
+      "ocupacao": "Motorista"
+    },
+    "endereco": {
+      "logradouro": "Lagoa de Pimenta",
+      "numero": "736",
+      "bairro": "Tatuape",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "cep": "82992299"
+    },
+    "sintomas_relatados": [
+      "Dor no Corpo",
+      "Tosse Seca",
+      "Dor de Garganta",
+      "Manchas na Pele",
+      "Nausea"
+    ],
+    "temperatura_corporal": 37.1,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Aguardando",
+    "nivel_gravidade_risco": 1,
+    "observacoes_medicas": "Sapiente natus repudiandae adipisci aliquid odit nemo officiis quisquam impedit odit libero."
+  },
+  {
+    "cpf_paciente": "704.303.054-43",
+    "nome_completo": "Lavínia Ramos",
+    "data_nascimento": {
+      "$date": "2018-09-28T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-17T07:53:55.315077Z"
+    },
+    "dados_demograficos": {
+      "idade": 7,
+      "genero": "Nao informado",
+      "ocupacao": "Enfermeiro"
+    },
+    "endereco": {
+      "logradouro": "Recanto Samuel Rodrigues",
+      "numero": "609",
+      "bairro": "Mooca",
+      "cidade": "Osasco",
+      "uf": "SP",
+      "cep": "47102-767"
+    },
+    "sintomas_relatados": [
+      "Diarreia",
+      "Manchas na Pele"
+    ],
+    "temperatura_corporal": 37.2,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Lisboa"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Gestante",
+      "Cardiopatia",
+      "Hipertensao"
+    ],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Dignissimos non est quaerat quasi similique voluptate consectetur fuga natus eum iure eaque dolorum."
+  },
+  {
+    "cpf_paciente": "527.758.416-19",
+    "nome_completo": "João Vitor Gomes",
+    "data_nascimento": {
+      "$date": "1946-07-24T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-05-11T06:53:55.315183Z"
+    },
+    "dados_demograficos": {
+      "idade": 79,
+      "genero": "Masculino",
+      "ocupacao": "Estudante"
+    },
+    "endereco": {
+      "logradouro": "Pátio de da Cruz",
+      "numero": "4823",
+      "bairro": "Tatuape",
+      "cidade": "Sao Paulo",
+      "uf": "SP",
+      "cep": "59532787"
+    },
+    "sintomas_relatados": [
+      "Dor de Cabeca",
+      "Tosse Seca",
+      "Manchas na Pele"
+    ],
+    "temperatura_corporal": 35.9,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Cardiopatia",
+      "Gestante"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 5,
+    "observacoes_medicas": "Soluta libero at hic itaque dolores nesciunt aliquid eligendi nisi sapiente perferendis enim ab."
+  },
+  {
+    "cpf_paciente": "596.401.658-83",
+    "nome_completo": "Catarina da Luz",
+    "data_nascimento": {
+      "$date": "1948-01-06T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-07T20:53:55.315273Z"
+    },
+    "dados_demograficos": {
+      "idade": 78,
+      "genero": "Masculino",
+      "ocupacao": "Professor"
+    },
+    "endereco": {
+      "logradouro": "Núcleo de Teixeira",
+      "numero": "2349",
+      "bairro": "Itaquera",
+      "cidade": "Sao Paulo",
+      "uf": "SP",
+      "cep": "50609-835"
+    },
+    "sintomas_relatados": [
+      "Dor de Cabeca",
+      "Coriza",
+      "Dispneia"
+    ],
+    "temperatura_corporal": 36.1,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Hipertensao",
+      "Cardiopatia",
+      "Asma"
+    ],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Enim harum ipsum mollitia repudiandae numquam nostrum consectetur atque fuga voluptates nam facilis corporis nobis."
+  },
+  {
+    "cpf_paciente": "557.192.856-52",
+    "nome_completo": "Ana Cecília Aparecida",
+    "data_nascimento": {
+      "$date": "1988-01-06T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-10T23:53:55.315399Z"
+    },
+    "dados_demograficos": {
+      "idade": 38,
+      "genero": "Outro",
+      "ocupacao": "Motorista"
+    },
+    "endereco": {
+      "logradouro": "Conjunto Silva",
+      "numero": "1868",
+      "bairro": "Centro",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "cep": "78729-825"
+    },
+    "sintomas_relatados": [
+      "Manchas na Pele",
+      "Falta de Ar"
+    ],
+    "temperatura_corporal": 37.9,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Asma",
+      "Cardiopatia"
+    ],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Et hic nulla sapiente nisi magni magni laudantium natus labore accusantium ex autem impedit esse tempore."
+  },
+  {
+    "cpf_paciente": "731.217.271-76",
+    "nome_completo": "Renan da Luz",
+    "data_nascimento": {
+      "$date": "2019-01-10T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-06T22:53:55.315489Z"
+    },
+    "dados_demograficos": {
+      "idade": 7,
+      "genero": "Outro",
+      "ocupacao": "Analista"
+    },
+    "endereco": {
+      "logradouro": "Trecho de Oliveira",
+      "numero": "5702",
+      "bairro": "Vila Mariana",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "cep": "09728962"
+    },
+    "sintomas_relatados": [
+      "Perda de Olfato",
+      "Dor de Garganta",
+      "Tosse Seca",
+      "Dor de Cabeca"
+    ],
+    "temperatura_corporal": 38.1,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Lisboa",
+        "Salvador"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Gestante",
+      "Cardiopatia"
+    ],
+    "resultado_exame": "Nao Realizado",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Adipisci veniam beatae accusantium et corrupti porro illum quod ullam."
+  },
+  {
+    "cpf_paciente": "705.895.782-78",
+    "nome_completo": "Srta. Stella Costela",
+    "data_nascimento": {
+      "$date": "1941-11-11T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-04T17:53:55.315636Z"
+    },
+    "dados_demograficos": {
+      "idade": 84,
+      "genero": "Feminino",
+      "ocupacao": "Enfermeiro"
+    },
+    "endereco": {
+      "logradouro": "Largo de Ribeiro",
+      "numero": "6533",
+      "bairro": "Itaquera",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "cep": "86527-858"
+    },
+    "sintomas_relatados": [
+      "Manchas na Pele",
+      "Dor no Corpo"
+    ],
+    "temperatura_corporal": 37.5,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Lisboa",
+        "Brasilia"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Diabetes"
+    ],
+    "resultado_exame": "Aguardando",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Perspiciatis sint perspiciatis rem eaque laborum vero eius error velit voluptatem quo."
+  },
+  {
+    "cpf_paciente": "289.226.801-05",
+    "nome_completo": "Dra. Rebeca Dias",
+    "data_nascimento": {
+      "$date": "1961-08-05T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-16T15:53:55.315786Z"
+    },
+    "dados_demograficos": {
+      "idade": 64,
+      "genero": "Outro",
+      "ocupacao": "Motorista"
+    },
+    "endereco": {
+      "logradouro": "Morro Yan da Paz",
+      "numero": "2663",
+      "bairro": "Tatuape",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "cep": "98665240"
+    },
+    "sintomas_relatados": [
+      "Tosse"
+    ],
+    "temperatura_corporal": 37.2,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Gestante",
+      "Diabetes"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Veritatis aspernatur unde omnis quibusdam distinctio repudiandae earum natus earum autem."
+  },
+  {
+    "cpf_paciente": "299.229.959-64",
+    "nome_completo": "Joaquim Aragão",
+    "data_nascimento": {
+      "$date": "2013-04-02T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-05-16T19:53:55.315939Z"
+    },
+    "dados_demograficos": {
+      "idade": 13,
+      "genero": "Feminino",
+      "ocupacao": "Professor"
+    },
+    "endereco": {
+      "logradouro": "Rua de Câmara",
+      "numero": "9459",
+      "bairro": "Santana",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "cep": "01657120"
+    },
+    "sintomas_relatados": [
+      "Perda de Olfato",
+      "Dor de Cabeca",
+      "Tosse Seca",
+      "Diarreia",
+      "Fadiga"
+    ],
+    "temperatura_corporal": 39.2,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Hipertensao",
+      "Asma"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Voluptate culpa officiis sunt labore officiis quidem enim eligendi animi quisquam officiis doloremque qui sed."
+  },
+  {
+    "cpf_paciente": "471.027.677-30",
+    "nome_completo": "Oliver Cavalcanti",
+    "data_nascimento": {
+      "$date": "1938-06-18T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-25T09:53:55.316080Z"
+    },
+    "dados_demograficos": {
+      "idade": 87,
+      "genero": "Masculino",
+      "ocupacao": "Enfermeiro"
+    },
+    "endereco": {
+      "logradouro": "Passarela Viana",
+      "numero": "5241",
+      "bairro": "Tatuape",
+      "cidade": "Santo Andre",
+      "uf": "SP",
+      "cep": "24004-991"
+    },
+    "sintomas_relatados": [
+      "Dispneia",
+      "Falta de Ar",
+      "Febre",
+      "Coriza"
+    ],
+    "temperatura_corporal": 36.1,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Gestante",
+      "Asma"
+    ],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Eligendi voluptatibus molestiae laudantium vel sed iusto deserunt beatae cum itaque ducimus."
+  },
+  {
+    "cpf_paciente": "104.696.325-26",
+    "nome_completo": "Lucca Vieira",
+    "data_nascimento": {
+      "$date": "1958-09-23T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-01-22T01:53:55.316216Z"
+    },
+    "dados_demograficos": {
+      "idade": 67,
+      "genero": "Outro",
+      "ocupacao": "Motorista"
+    },
+    "endereco": {
+      "logradouro": "Travessa Matheus Cavalcanti",
+      "numero": "2620",
+      "bairro": "Itaquera",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "cep": "68516-122"
+    },
+    "sintomas_relatados": [
+      "Dor de Garganta",
+      "Perda de Olfato",
+      "Tosse Seca"
+    ],
+    "temperatura_corporal": 37.7,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Manaus",
+        "Rio de Janeiro"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Hipertensao",
+      "Cardiopatia"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Eum dolorum ea doloremque quidem veritatis error quam accusamus officiis possimus aperiam blanditiis esse."
+  },
+  {
+    "cpf_paciente": "748.016.245-61",
+    "nome_completo": "Sarah Santos",
+    "data_nascimento": {
+      "$date": "1988-07-24T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-13T07:53:55.316337Z"
+    },
+    "dados_demograficos": {
+      "idade": 37,
+      "genero": "Outro",
+      "ocupacao": "Professor"
+    },
+    "endereco": {
+      "logradouro": "Vila Isaac Porto",
+      "numero": "6573",
+      "bairro": "Centro",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "cep": "59332-727"
+    },
+    "sintomas_relatados": [
+      "Perda de Paladar"
+    ],
+    "temperatura_corporal": 38.2,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Brasilia",
+        "Recife"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Hipertensao",
+      "Gestante",
+      "Asma"
+    ],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Fuga praesentium totam quidem reiciendis repudiandae quis perspiciatis nisi ratione minima minus facere totam beatae repudiandae."
+  },
+  {
+    "cpf_paciente": "585.239.868-39",
+    "nome_completo": "Vitor Gabriel Cassiano",
+    "data_nascimento": {
+      "$date": "2002-03-07T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-05-16T18:53:55.316433Z"
+    },
+    "dados_demograficos": {
+      "idade": 24,
+      "genero": "Feminino",
+      "ocupacao": "Motorista"
+    },
+    "endereco": {
+      "logradouro": "Largo Moreira",
+      "numero": "5466",
+      "bairro": "Itaquera",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "cep": "13971-870"
+    },
+    "sintomas_relatados": [
+      "Perda de Paladar"
+    ],
+    "temperatura_corporal": 37.7,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Brasilia",
+        "Salvador",
+        "Recife"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Imunossupressao",
+      "Asma",
+      "Diabetes"
+    ],
+    "resultado_exame": "Nao Realizado",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Consequatur impedit natus nam perferendis est accusantium ducimus a dolor asperiores incidunt praesentium molestiae."
+  },
+  {
+    "cpf_paciente": "705.516.940-25",
+    "nome_completo": "Ravy Andrade",
+    "data_nascimento": {
+      "$date": "1941-08-02T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-06T04:53:55.316538Z"
+    },
+    "dados_demograficos": {
+      "idade": 84,
+      "genero": "Outro",
+      "ocupacao": "Analista"
+    },
+    "endereco": {
+      "logradouro": "Pátio Luiz Miguel Vargas",
+      "numero": "9487",
+      "bairro": "Mooca",
+      "cidade": "Sao Paulo",
+      "uf": "SP",
+      "cep": "65676618"
+    },
+    "sintomas_relatados": [
+      "Dor no Corpo",
+      "Tosse",
+      "Perda de Paladar",
+      "Dispneia",
+      "Dor de Cabeca"
+    ],
+    "temperatura_corporal": 38.3,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Imunossupressao",
+      "Gestante"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Officiis expedita debitis modi minus quas dolore a ad."
+  },
+  {
+    "cpf_paciente": "075.626.368-93",
+    "nome_completo": "Ísis Lima",
+    "data_nascimento": {
+      "$date": "1973-12-28T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-11T00:53:55.316665Z"
+    },
+    "dados_demograficos": {
+      "idade": 52,
+      "genero": "Nao informado",
+      "ocupacao": "Aposentado"
+    },
+    "endereco": {
+      "logradouro": "Parque de da Conceição",
+      "numero": "1030",
+      "bairro": "Pinheiros",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "cep": "75243106"
+    },
+    "sintomas_relatados": [
+      "Dor de Garganta",
+      "Falta de Ar"
+    ],
+    "temperatura_corporal": 36.5,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Hipertensao",
+      "Gestante",
+      "Diabetes"
+    ],
+    "resultado_exame": "Nao Realizado",
+    "nivel_gravidade_risco": 1,
+    "observacoes_medicas": "Quisquam sunt accusamus dignissimos aut alias nisi praesentium aliquid qui illo doloremque dolor sint animi magnam."
+  },
+  {
+    "cpf_paciente": "497.334.843-00",
+    "nome_completo": "Liam Oliveira",
+    "data_nascimento": {
+      "$date": "1972-10-02T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-01-21T10:53:55.316799Z"
+    },
+    "dados_demograficos": {
+      "idade": 53,
+      "genero": "Outro",
+      "ocupacao": "Analista"
+    },
+    "endereco": {
+      "logradouro": "Viela de Duarte",
+      "numero": "3406",
+      "bairro": "Itaquera",
+      "cidade": "Osasco",
+      "uf": "SP",
+      "cep": "42836440"
+    },
+    "sintomas_relatados": [
+      "Falta de Ar",
+      "Coriza",
+      "Dor de Garganta"
+    ],
+    "temperatura_corporal": 37.8,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Asma",
+      "Hipertensao",
+      "Cardiopatia"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Veniam sunt tenetur numquam incidunt libero voluptas velit perferendis ratione eum impedit corrupti fugiat quidem."
+  },
+  {
+    "cpf_paciente": "652.404.157-73",
+    "nome_completo": "Henry Gabriel da Rosa",
+    "data_nascimento": {
+      "$date": "1997-10-30T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-27T11:53:55.316901Z"
+    },
+    "dados_demograficos": {
+      "idade": 28,
+      "genero": "Nao informado",
+      "ocupacao": "Motorista"
+    },
+    "endereco": {
+      "logradouro": "Distrito de Martins",
+      "numero": "3320",
+      "bairro": "Santana",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "cep": "86688263"
+    },
+    "sintomas_relatados": [
+      "Perda de Olfato",
+      "Manchas na Pele",
+      "Nausea",
+      "Dor de Cabeca",
+      "Diarreia"
+    ],
+    "temperatura_corporal": 38.8,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Dignissimos officia ullam sed at quam deleniti eaque perferendis nobis sit."
+  },
+  {
+    "cpf_paciente": "301.657.120-07",
+    "nome_completo": "Helena Mendes",
+    "data_nascimento": {
+      "$date": "1958-12-29T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-12T14:53:55.317067Z"
+    },
+    "dados_demograficos": {
+      "idade": 67,
+      "genero": "Nao informado",
+      "ocupacao": "Analista"
+    },
+    "endereco": {
+      "logradouro": "Loteamento da Rosa",
+      "numero": "7803",
+      "bairro": "Itaquera",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "cep": "33173936"
+    },
+    "sintomas_relatados": [
+      "Tosse Seca",
+      "Dispneia"
+    ],
+    "temperatura_corporal": 39.1,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Recife",
+        "Lisboa"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Hipertensao"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Mollitia quod fugit modi facere ea maiores libero atque voluptatem."
+  },
+  {
+    "cpf_paciente": "026.206.724-22",
+    "nome_completo": "Sr. Léo Dias",
+    "data_nascimento": {
+      "$date": "1997-04-13T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-01-29T18:53:55.317292Z"
+    },
+    "dados_demograficos": {
+      "idade": 29,
+      "genero": "Feminino",
+      "ocupacao": "Enfermeiro"
+    },
+    "endereco": {
+      "logradouro": "Área Pedro Miguel Sousa",
+      "numero": "9315",
+      "bairro": "Vila Mariana",
+      "cidade": "Osasco",
+      "uf": "SP",
+      "cep": "04899642"
+    },
+    "sintomas_relatados": [
+      "Perda de Olfato"
+    ],
+    "temperatura_corporal": 36.9,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Ex fugit rerum libero omnis placeat ducimus reprehenderit vitae odit."
+  },
+  {
+    "cpf_paciente": "420.549.329-06",
+    "nome_completo": "Eloá Siqueira",
+    "data_nascimento": {
+      "$date": "2000-02-26T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-01-31T23:53:55.317409Z"
+    },
+    "dados_demograficos": {
+      "idade": 26,
+      "genero": "Nao informado",
+      "ocupacao": "Aposentado"
+    },
+    "endereco": {
+      "logradouro": "Esplanada João Lucas Silveira",
+      "numero": "7017",
+      "bairro": "Tatuape",
+      "cidade": "Sao Paulo",
+      "uf": "SP",
+      "cep": "28080-100"
+    },
+    "sintomas_relatados": [
+      "Dor de Garganta",
+      "Coriza",
+      "Tosse",
+      "Perda de Olfato",
+      "Diarreia"
+    ],
+    "temperatura_corporal": 37.4,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Hipertensao",
+      "Diabetes"
+    ],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Consequuntur occaecati architecto corrupti dolor iste aperiam odit ut totam omnis accusamus minus."
+  },
+  {
+    "cpf_paciente": "637.454.990-26",
+    "nome_completo": "Antony Moura",
+    "data_nascimento": {
+      "$date": "1989-05-14T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-17T23:53:55.317513Z"
+    },
+    "dados_demograficos": {
+      "idade": 37,
+      "genero": "Outro",
+      "ocupacao": "Analista"
+    },
+    "endereco": {
+      "logradouro": "Ladeira de Nascimento",
+      "numero": "3881",
+      "bairro": "Centro",
+      "cidade": "Sao Paulo",
+      "uf": "SP",
+      "cep": "08621-182"
+    },
+    "sintomas_relatados": [
+      "Tosse"
+    ],
+    "temperatura_corporal": 37.7,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Cardiopatia"
+    ],
+    "resultado_exame": "Nao Realizado",
+    "nivel_gravidade_risco": 1,
+    "observacoes_medicas": "Deleniti minima repellendus eaque id fuga illo natus voluptatibus dolorem."
+  },
+  {
+    "cpf_paciente": "933.272.795-35",
+    "nome_completo": "Ana Beatriz Borges",
+    "data_nascimento": {
+      "$date": "1944-05-10T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-28T21:53:55.317653Z"
+    },
+    "dados_demograficos": {
+      "idade": 82,
+      "genero": "Nao informado",
+      "ocupacao": "Aposentado"
+    },
+    "endereco": {
+      "logradouro": "Parque Gabriela Novaes",
+      "numero": "8816",
+      "bairro": "Mooca",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "cep": "00217-659"
+    },
+    "sintomas_relatados": [
+      "Perda de Paladar",
+      "Falta de Ar"
+    ],
+    "temperatura_corporal": 38.8,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Gestante",
+      "Diabetes"
+    ],
+    "resultado_exame": "Nao Realizado",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Tempora ullam dolorem temporibus porro necessitatibus earum unde."
+  },
+  {
+    "cpf_paciente": "839.822.587-40",
+    "nome_completo": "Ana Beatriz Cavalcanti",
+    "data_nascimento": {
+      "$date": "1971-07-18T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-05-06T22:53:55.317801Z"
+    },
+    "dados_demograficos": {
+      "idade": 54,
+      "genero": "Masculino",
+      "ocupacao": "Analista"
+    },
+    "endereco": {
+      "logradouro": "Alameda Oliver Pastor",
+      "numero": "9564",
+      "bairro": "Itaquera",
+      "cidade": "Sao Paulo",
+      "uf": "SP",
+      "cep": "61429396"
+    },
+    "sintomas_relatados": [
+      "Diarreia",
+      "Manchas na Pele",
+      "Tosse Seca",
+      "Dor de Garganta",
+      "Coriza"
+    ],
+    "temperatura_corporal": 39.8,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Lisboa",
+        "Rio de Janeiro"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Diabetes",
+      "Imunossupressao"
+    ],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Ex quidem consequuntur voluptates quam magnam voluptate amet ipsa saepe excepturi quisquam veritatis id quo."
+  },
+  {
+    "cpf_paciente": "064.039.106-04",
+    "nome_completo": "Júlia Viana",
+    "data_nascimento": {
+      "$date": "1937-06-01T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-06T21:53:55.317957Z"
+    },
+    "dados_demograficos": {
+      "idade": 88,
+      "genero": "Feminino",
+      "ocupacao": "Estudante"
+    },
+    "endereco": {
+      "logradouro": "Residencial Rafael Fogaça",
+      "numero": "997",
+      "bairro": "Vila Mariana",
+      "cidade": "Santo Andre",
+      "uf": "SP",
+      "cep": "62961-943"
+    },
+    "sintomas_relatados": [
+      "Tosse",
+      "Dor de Garganta",
+      "Perda de Paladar",
+      "Coriza"
+    ],
+    "temperatura_corporal": 35.7,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Aspernatur culpa quae odio qui et autem a."
+  },
+  {
+    "cpf_paciente": "825.128.682-49",
+    "nome_completo": "Maria Cecília Teixeira",
+    "data_nascimento": {
+      "$date": "1975-05-05T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-17T12:53:55.318066Z"
+    },
+    "dados_demograficos": {
+      "idade": 51,
+      "genero": "Feminino",
+      "ocupacao": "Aposentado"
+    },
+    "endereco": {
+      "logradouro": "Colônia João Borges",
+      "numero": "382",
+      "bairro": "Santana",
+      "cidade": "Santo Andre",
+      "uf": "SP",
+      "cep": "67888610"
+    },
+    "sintomas_relatados": [
+      "Tosse",
+      "Manchas na Pele",
+      "Perda de Olfato",
+      "Falta de Ar"
+    ],
+    "temperatura_corporal": 38.7,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Asma",
+      "Cardiopatia",
+      "Imunossupressao"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Explicabo at nisi eveniet harum eos harum assumenda."
+  },
+  {
+    "cpf_paciente": "106.903.311-18",
+    "nome_completo": "Vicente Cavalcante",
+    "data_nascimento": {
+      "$date": "2009-07-15T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-06T18:53:55.318160Z"
+    },
+    "dados_demograficos": {
+      "idade": 16,
+      "genero": "Nao informado",
+      "ocupacao": "Estudante"
+    },
+    "endereco": {
+      "logradouro": "Parque de Cavalcante",
+      "numero": "807",
+      "bairro": "Mooca",
+      "cidade": "Sao Paulo",
+      "uf": "SP",
+      "cep": "44472126"
+    },
+    "sintomas_relatados": [
+      "Perda de Paladar",
+      "Dor de Garganta",
+      "Perda de Olfato",
+      "Fadiga",
+      "Nausea"
+    ],
+    "temperatura_corporal": 37.4,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Brasilia"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Asma",
+      "Hipertensao",
+      "Gestante"
+    ],
+    "resultado_exame": "Nao Realizado",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "In laborum asperiores dolorum doloribus numquam nisi deserunt autem esse veniam."
+  },
+  {
+    "cpf_paciente": "959.953.428-00",
+    "nome_completo": "Maria Helena Farias",
+    "data_nascimento": {
+      "$date": "1978-08-07T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-23T06:53:55.318254Z"
+    },
+    "dados_demograficos": {
+      "idade": 47,
+      "genero": "Outro",
+      "ocupacao": "Enfermeiro"
+    },
+    "endereco": {
+      "logradouro": "Loteamento Lorena Rezende",
+      "numero": "1008",
+      "bairro": "Pinheiros",
+      "cidade": "Santo Andre",
+      "uf": "SP",
+      "cep": "45937526"
+    },
+    "sintomas_relatados": [
+      "Manchas na Pele",
+      "Diarreia"
+    ],
+    "temperatura_corporal": 38.2,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Recife"
+      ]
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Eos possimus laudantium nemo doloribus fugiat repellendus hic beatae natus nihil molestias."
+  },
+  {
+    "cpf_paciente": "334.270.866-23",
+    "nome_completo": "Ravi Santos",
+    "data_nascimento": {
+      "$date": "2008-04-02T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-11T03:53:55.318359Z"
+    },
+    "dados_demograficos": {
+      "idade": 18,
+      "genero": "Masculino",
+      "ocupacao": "Comerciante"
+    },
+    "endereco": {
+      "logradouro": "Praia da Rocha",
+      "numero": "3988",
+      "bairro": "Santana",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "cep": "67243426"
+    },
+    "sintomas_relatados": [
+      "Manchas na Pele",
+      "Dor de Garganta",
+      "Dor no Corpo",
+      "Nausea"
+    ],
+    "temperatura_corporal": 37.1,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Cardiopatia",
+      "Hipertensao",
+      "Asma"
+    ],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Asperiores voluptatibus laboriosam id magni ullam porro molestiae ratione facere tempora modi."
+  },
+  {
+    "cpf_paciente": "901.398.373-10",
+    "nome_completo": "Cauê Vargas",
+    "data_nascimento": {
+      "$date": "2020-03-29T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-01-30T09:53:55.318486Z"
+    },
+    "dados_demograficos": {
+      "idade": 6,
+      "genero": "Outro",
+      "ocupacao": "Professor"
+    },
+    "endereco": {
+      "logradouro": "Viaduto Rios",
+      "numero": "3480",
+      "bairro": "Mooca",
+      "cidade": "Sao Paulo",
+      "uf": "SP",
+      "cep": "29096-561"
+    },
+    "sintomas_relatados": [
+      "Perda de Olfato"
+    ],
+    "temperatura_corporal": 39.1,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Salvador",
+        "Buenos Aires"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Asma",
+      "Diabetes",
+      "Hipertensao"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Atque dolore quia nam porro dolore fugiat."
+  },
+  {
+    "cpf_paciente": "458.771.753-35",
+    "nome_completo": "Sarah Cassiano",
+    "data_nascimento": {
+      "$date": "1996-05-28T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-04T09:53:55.318588Z"
+    },
+    "dados_demograficos": {
+      "idade": 29,
+      "genero": "Nao informado",
+      "ocupacao": "Professor"
+    },
+    "endereco": {
+      "logradouro": "Alameda Maria Sophia Caldeira",
+      "numero": "9226",
+      "bairro": "Mooca",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "cep": "61125-457"
+    },
+    "sintomas_relatados": [
+      "Nausea",
+      "Fadiga",
+      "Perda de Paladar",
+      "Diarreia",
+      "Dor de Garganta"
+    ],
+    "temperatura_corporal": 35.6,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Asma",
+      "Cardiopatia"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Maxime expedita atque quam iste architecto aliquid quae ad exercitationem."
+  },
+  {
+    "cpf_paciente": "378.547.772-41",
+    "nome_completo": "Eloah Sousa",
+    "data_nascimento": {
+      "$date": "1948-04-08T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-17T08:53:55.318686Z"
+    },
+    "dados_demograficos": {
+      "idade": 78,
+      "genero": "Masculino",
+      "ocupacao": "Motorista"
+    },
+    "endereco": {
+      "logradouro": "Rua Cavalcanti",
+      "numero": "8964",
+      "bairro": "Itaquera",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "cep": "58673622"
+    },
+    "sintomas_relatados": [
+      "Perda de Olfato",
+      "Dispneia",
+      "Diarreia",
+      "Nausea",
+      "Perda de Paladar"
+    ],
+    "temperatura_corporal": 39.9,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Hipertensao",
+      "Gestante"
+    ],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Hic qui sunt ipsum inventore a dolor eius provident recusandae neque reiciendis modi."
+  },
+  {
+    "cpf_paciente": "312.038.750-96",
+    "nome_completo": "Sr. Raul Camargo",
+    "data_nascimento": {
+      "$date": "1983-03-03T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-02T23:53:55.318786Z"
+    },
+    "dados_demograficos": {
+      "idade": 43,
+      "genero": "Nao informado",
+      "ocupacao": "Analista"
+    },
+    "endereco": {
+      "logradouro": "Viaduto Mariana Moura",
+      "numero": "8003",
+      "bairro": "Centro",
+      "cidade": "Sao Paulo",
+      "uf": "SP",
+      "cep": "96969-155"
+    },
+    "sintomas_relatados": [
+      "Falta de Ar",
+      "Febre",
+      "Dor de Garganta",
+      "Diarreia",
+      "Tosse Seca"
+    ],
+    "temperatura_corporal": 38.1,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Rio de Janeiro",
+        "Lisboa"
+      ]
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Nulla repellendus provident error nostrum assumenda consequatur blanditiis esse delectus possimus magni in consequuntur."
+  },
+  {
+    "cpf_paciente": "454.615.679-08",
+    "nome_completo": "Ester Mendonça",
+    "data_nascimento": {
+      "$date": "1985-08-10T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-19T21:53:55.318917Z"
+    },
+    "dados_demograficos": {
+      "idade": 40,
+      "genero": "Masculino",
+      "ocupacao": "Enfermeiro"
+    },
+    "endereco": {
+      "logradouro": "Setor de Sales",
+      "numero": "1330",
+      "bairro": "Centro",
+      "cidade": "Sao Paulo",
+      "uf": "SP",
+      "cep": "82742257"
+    },
+    "sintomas_relatados": [
+      "Nausea",
+      "Dor de Cabeca",
+      "Dor de Garganta",
+      "Diarreia",
+      "Febre"
+    ],
+    "temperatura_corporal": 37.4,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Hipertensao",
+      "Diabetes",
+      "Imunossupressao"
+    ],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 5,
+    "observacoes_medicas": "Amet facere ab consequatur repellendus vitae magnam libero placeat impedit saepe laborum assumenda adipisci quis eos."
+  },
+  {
+    "cpf_paciente": "591.803.397-19",
+    "nome_completo": "Vitor Gabriel da Paz",
+    "data_nascimento": {
+      "$date": "1970-10-17T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-17T18:53:55.319020Z"
+    },
+    "dados_demograficos": {
+      "idade": 55,
+      "genero": "Feminino",
+      "ocupacao": "Analista"
+    },
+    "endereco": {
+      "logradouro": "Quadra Nunes",
+      "numero": "4603",
+      "bairro": "Centro",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "cep": "88191-485"
+    },
+    "sintomas_relatados": [
+      "Dor de Garganta",
+      "Coriza",
+      "Febre",
+      "Falta de Ar"
+    ],
+    "temperatura_corporal": 40.0,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Reprehenderit aliquam quaerat molestias voluptatibus aut rerum quibusdam error voluptatum ipsum expedita repellendus ipsa voluptatibus."
+  },
+  {
+    "cpf_paciente": "939.685.621-51",
+    "nome_completo": "Luiz Fernando Santos",
+    "data_nascimento": {
+      "$date": "1965-08-19T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-17T20:53:55.319216Z"
+    },
+    "dados_demograficos": {
+      "idade": 60,
+      "genero": "Outro",
+      "ocupacao": "Professor"
+    },
+    "endereco": {
+      "logradouro": "Vereda de Lima",
+      "numero": "1610",
+      "bairro": "Campo Belo",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "cep": "92330958"
+    },
+    "sintomas_relatados": [
+      "Febre",
+      "Fadiga",
+      "Dispneia"
+    ],
+    "temperatura_corporal": 39.5,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Gestante"
+    ],
+    "resultado_exame": "Nao Realizado",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Nisi cumque voluptatem eos nemo veritatis maiores tempore repellendus consequatur quibusdam."
+  },
+  {
+    "cpf_paciente": "662.961.943-90",
+    "nome_completo": "João Guilherme Rezende",
+    "data_nascimento": {
+      "$date": "1989-05-27T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-19T17:53:55.319364Z"
+    },
+    "dados_demograficos": {
+      "idade": 36,
+      "genero": "Feminino",
+      "ocupacao": "Enfermeiro"
+    },
+    "endereco": {
+      "logradouro": "Vila Cardoso",
+      "numero": "2536",
+      "bairro": "Campo Belo",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "cep": "25367294"
+    },
+    "sintomas_relatados": [
+      "Dispneia",
+      "Manchas na Pele",
+      "Perda de Olfato"
+    ],
+    "temperatura_corporal": 39.1,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Asma",
+      "Diabetes",
+      "Gestante"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Impedit iste odio sunt at maiores eius vel fuga veniam eveniet a quo quasi quasi itaque."
+  },
+  {
+    "cpf_paciente": "121.267.888-57",
+    "nome_completo": "Sra. Ana Luiza Vieira",
+    "data_nascimento": {
+      "$date": "2023-10-10T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-30T16:53:55.319506Z"
+    },
+    "dados_demograficos": {
+      "idade": 2,
+      "genero": "Feminino",
+      "ocupacao": "Professor"
+    },
+    "endereco": {
+      "logradouro": "Passarela de Cunha",
+      "numero": "5808",
+      "bairro": "Vila Mariana",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "cep": "37454-589"
+    },
+    "sintomas_relatados": [
+      "Dor no Corpo",
+      "Tosse Seca",
+      "Diarreia"
+    ],
+    "temperatura_corporal": 38.4,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Necessitatibus laborum exercitationem placeat aliquid aut quos itaque commodi."
+  },
+  {
+    "cpf_paciente": "398.262.244-13",
+    "nome_completo": "Mirella Abreu",
+    "data_nascimento": {
+      "$date": "1954-11-20T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-17T04:53:55.319651Z"
+    },
+    "dados_demograficos": {
+      "idade": 71,
+      "genero": "Masculino",
+      "ocupacao": "Professor"
+    },
+    "endereco": {
+      "logradouro": "Estrada João Rezende",
+      "numero": "2749",
+      "bairro": "Campo Belo",
+      "cidade": "Osasco",
+      "uf": "SP",
+      "cep": "24154-152"
+    },
+    "sintomas_relatados": [
+      "Diarreia",
+      "Perda de Paladar",
+      "Febre"
+    ],
+    "temperatura_corporal": 37.5,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Lisboa",
+        "Rio de Janeiro"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Cardiopatia",
+      "Gestante"
+    ],
+    "resultado_exame": "Aguardando",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Id esse praesentium doloremque omnis provident a."
+  },
+  {
+    "cpf_paciente": "659.657.569-17",
+    "nome_completo": "Davi Lucca Pastor",
+    "data_nascimento": {
+      "$date": "1998-04-12T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-05-04T10:53:55.319822Z"
+    },
+    "dados_demograficos": {
+      "idade": 28,
+      "genero": "Outro",
+      "ocupacao": "Estudante"
+    },
+    "endereco": {
+      "logradouro": "Rua Rodrigues",
+      "numero": "3300",
+      "bairro": "Itaquera",
+      "cidade": "Osasco",
+      "uf": "SP",
+      "cep": "00516-271"
+    },
+    "sintomas_relatados": [
+      "Dor de Cabeca",
+      "Fadiga",
+      "Nausea"
+    ],
+    "temperatura_corporal": 36.4,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Imunossupressao",
+      "Gestante",
+      "Hipertensao"
+    ],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Fugit quas aut et sunt consequatur quo quidem consequatur voluptatibus."
+  },
+  {
+    "cpf_paciente": "519.398.280-82",
+    "nome_completo": "Vinícius Nunes",
+    "data_nascimento": {
+      "$date": "1952-10-29T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-17T05:53:55.319939Z"
+    },
+    "dados_demograficos": {
+      "idade": 73,
+      "genero": "Masculino",
+      "ocupacao": "Comerciante"
+    },
+    "endereco": {
+      "logradouro": "Vale Rezende",
+      "numero": "4783",
+      "bairro": "Vila Mariana",
+      "cidade": "Santo Andre",
+      "uf": "SP",
+      "cep": "75326973"
+    },
+    "sintomas_relatados": [
+      "Dor no Corpo",
+      "Dor de Cabeca",
+      "Nausea",
+      "Manchas na Pele"
+    ],
+    "temperatura_corporal": 38.7,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Imunossupressao",
+      "Hipertensao",
+      "Asma"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Tempore consequuntur commodi quas expedita inventore ratione dolorum."
+  },
+  {
+    "cpf_paciente": "179.796.886-60",
+    "nome_completo": "Josué Novaes",
+    "data_nascimento": {
+      "$date": "2021-02-12T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-13T18:53:55.320063Z"
+    },
+    "dados_demograficos": {
+      "idade": 5,
+      "genero": "Outro",
+      "ocupacao": "Analista"
+    },
+    "endereco": {
+      "logradouro": "Trevo de Silveira",
+      "numero": "8806",
+      "bairro": "Vila Mariana",
+      "cidade": "Sao Paulo",
+      "uf": "SP",
+      "cep": "04389-836"
+    },
+    "sintomas_relatados": [
+      "Falta de Ar",
+      "Dor de Cabeca"
+    ],
+    "temperatura_corporal": 39.2,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Asma"
+    ],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Officia quos recusandae dolores harum dolores odit architecto suscipit accusamus facere."
+  },
+  {
+    "cpf_paciente": "656.101.438-37",
+    "nome_completo": "Mathias Nunes",
+    "data_nascimento": {
+      "$date": "1976-06-15T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-15T03:53:55.320156Z"
+    },
+    "dados_demograficos": {
+      "idade": 49,
+      "genero": "Masculino",
+      "ocupacao": "Comerciante"
+    },
+    "endereco": {
+      "logradouro": "Núcleo Zoe Rodrigues",
+      "numero": "6139",
+      "bairro": "Campo Belo",
+      "cidade": "Santo Andre",
+      "uf": "SP",
+      "cep": "71091043"
+    },
+    "sintomas_relatados": [
+      "Tosse",
+      "Falta de Ar",
+      "Dispneia"
+    ],
+    "temperatura_corporal": 39.2,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Nao Realizado",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Ullam veniam id enim quae quisquam incidunt."
+  },
+  {
+    "cpf_paciente": "545.738.757-78",
+    "nome_completo": "Vitor Gabriel Nascimento",
+    "data_nascimento": {
+      "$date": "1988-02-19T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-05-09T05:53:55.320291Z"
+    },
+    "dados_demograficos": {
+      "idade": 38,
+      "genero": "Nao informado",
+      "ocupacao": "Enfermeiro"
+    },
+    "endereco": {
+      "logradouro": "Distrito de da Mota",
+      "numero": "1110",
+      "bairro": "Santana",
+      "cidade": "Sao Paulo",
+      "uf": "SP",
+      "cep": "41832856"
+    },
+    "sintomas_relatados": [
+      "Nausea",
+      "Dor de Garganta",
+      "Tosse",
+      "Dor no Corpo",
+      "Febre"
+    ],
+    "temperatura_corporal": 39.4,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Rio de Janeiro"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Diabetes",
+      "Asma",
+      "Cardiopatia"
+    ],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 5,
+    "observacoes_medicas": "Odio rerum perspiciatis architecto praesentium quas sed animi assumenda ipsa iste non est qui qui blanditiis."
+  },
+  {
+    "cpf_paciente": "586.736.226-46",
+    "nome_completo": "Srta. Elisa Monteiro",
+    "data_nascimento": {
+      "$date": "1952-01-22T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-01T19:53:55.320422Z"
+    },
+    "dados_demograficos": {
+      "idade": 74,
+      "genero": "Masculino",
+      "ocupacao": "Comerciante"
+    },
+    "endereco": {
+      "logradouro": "Rua Pietra Viana",
+      "numero": "9712",
+      "bairro": "Campo Belo",
+      "cidade": "Santo Andre",
+      "uf": "SP",
+      "cep": "25241-056"
+    },
+    "sintomas_relatados": [
+      "Falta de Ar",
+      "Tosse Seca",
+      "Perda de Olfato"
+    ],
+    "temperatura_corporal": 35.5,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Salvador"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Gestante"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Minima ea voluptate occaecati libero magni animi similique cumque culpa quo."
+  },
+  {
+    "cpf_paciente": "255.371.478-58",
+    "nome_completo": "Bruna da Conceição",
+    "data_nascimento": {
+      "$date": "2011-06-30T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-01T09:53:55.320541Z"
+    },
+    "dados_demograficos": {
+      "idade": 14,
+      "genero": "Nao informado",
+      "ocupacao": "Estudante"
+    },
+    "endereco": {
+      "logradouro": "Rodovia de Abreu",
+      "numero": "6441",
+      "bairro": "Vila Mariana",
+      "cidade": "Osasco",
+      "uf": "SP",
+      "cep": "03075622"
+    },
+    "sintomas_relatados": [
+      "Manchas na Pele",
+      "Nausea",
+      "Perda de Olfato"
+    ],
+    "temperatura_corporal": 37.2,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Mollitia totam qui in eum impedit quam."
+  },
+  {
+    "cpf_paciente": "341.252.866-80",
+    "nome_completo": "Marcelo Campos",
+    "data_nascimento": {
+      "$date": "1970-04-21T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-06T15:53:55.320696Z"
+    },
+    "dados_demograficos": {
+      "idade": 56,
+      "genero": "Nao informado",
+      "ocupacao": "Comerciante"
+    },
+    "endereco": {
+      "logradouro": "Viela de Aragão",
+      "numero": "3053",
+      "bairro": "Itaquera",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "cep": "38061744"
+    },
+    "sintomas_relatados": [
+      "Dispneia",
+      "Tosse",
+      "Falta de Ar",
+      "Nausea"
+    ],
+    "temperatura_corporal": 38.8,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Salvador",
+        "Brasilia",
+        "Lisboa"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Imunossupressao",
+      "Gestante"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Assumenda itaque fuga eos quos qui doloribus fuga voluptas voluptatum quod quasi."
+  },
+  {
+    "cpf_paciente": "688.767.677-03",
+    "nome_completo": "Dom Abreu",
+    "data_nascimento": {
+      "$date": "2007-10-09T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-30T17:53:55.320810Z"
+    },
+    "dados_demograficos": {
+      "idade": 18,
+      "genero": "Feminino",
+      "ocupacao": "Aposentado"
+    },
+    "endereco": {
+      "logradouro": "Alameda Ravi Lucca Nogueira",
+      "numero": "3623",
+      "bairro": "Santana",
+      "cidade": "Sao Paulo",
+      "uf": "SP",
+      "cep": "05064-138"
+    },
+    "sintomas_relatados": [
+      "Dor de Cabeca",
+      "Tosse",
+      "Diarreia",
+      "Dor no Corpo"
+    ],
+    "temperatura_corporal": 36.8,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Recife",
+        "Salvador",
+        "Manaus"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Imunossupressao",
+      "Diabetes",
+      "Asma"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "In vero voluptate consequuntur eius aliquam doloremque sapiente impedit tempora."
+  },
+  {
+    "cpf_paciente": "580.783.613-86",
+    "nome_completo": "Srta. Aylla Montenegro",
+    "data_nascimento": {
+      "$date": "1995-10-13T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-13T18:53:55.320953Z"
+    },
+    "dados_demograficos": {
+      "idade": 30,
+      "genero": "Nao informado",
+      "ocupacao": "Enfermeiro"
+    },
+    "endereco": {
+      "logradouro": "Vereda Gonçalves",
+      "numero": "5721",
+      "bairro": "Vila Mariana",
+      "cidade": "Santo Andre",
+      "uf": "SP",
+      "cep": "99062344"
+    },
+    "sintomas_relatados": [
+      "Nausea",
+      "Manchas na Pele",
+      "Diarreia",
+      "Coriza",
+      "Dor de Garganta"
+    ],
+    "temperatura_corporal": 39.7,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Unde hic rerum eveniet iste doloremque velit consequatur quo autem autem ipsum."
+  },
+  {
+    "cpf_paciente": "962.923.309-66",
+    "nome_completo": "Bárbara Nascimento",
+    "data_nascimento": {
+      "$date": "1976-02-15T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-07T02:53:55.321048Z"
+    },
+    "dados_demograficos": {
+      "idade": 50,
+      "genero": "Outro",
+      "ocupacao": "Estudante"
+    },
+    "endereco": {
+      "logradouro": "Favela Marcela das Neves",
+      "numero": "8837",
+      "bairro": "Pinheiros",
+      "cidade": "Osasco",
+      "uf": "SP",
+      "cep": "41124-903"
+    },
+    "sintomas_relatados": [
+      "Manchas na Pele"
+    ],
+    "temperatura_corporal": 40.2,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Hipertensao"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Corporis quae voluptas id aliquid error reprehenderit cupiditate veritatis sequi nam mollitia."
+  },
+  {
+    "cpf_paciente": "042.232.536-89",
+    "nome_completo": "Bella Vieira",
+    "data_nascimento": {
+      "$date": "1946-04-11T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-20T15:53:55.321199Z"
+    },
+    "dados_demograficos": {
+      "idade": 80,
+      "genero": "Outro",
+      "ocupacao": "Analista"
+    },
+    "endereco": {
+      "logradouro": "Condomínio Albuquerque",
+      "numero": "6796",
+      "bairro": "Campo Belo",
+      "cidade": "Santo Andre",
+      "uf": "SP",
+      "cep": "32365199"
+    },
+    "sintomas_relatados": [
+      "Dor de Cabeca",
+      "Dispneia",
+      "Perda de Olfato"
+    ],
+    "temperatura_corporal": 35.9,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Manaus"
+      ]
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Nao Realizado",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Totam asperiores voluptatum deserunt officia repellat at sed repellat commodi velit."
+  },
+  {
+    "cpf_paciente": "518.636.374-00",
+    "nome_completo": "Pedro Silveira",
+    "data_nascimento": {
+      "$date": "1940-04-11T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-10T10:53:55.321293Z"
+    },
+    "dados_demograficos": {
+      "idade": 86,
+      "genero": "Outro",
+      "ocupacao": "Estudante"
+    },
+    "endereco": {
+      "logradouro": "Residencial Bento Garcia",
+      "numero": "9478",
+      "bairro": "Pinheiros",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "cep": "25324-472"
+    },
+    "sintomas_relatados": [
+      "Nausea",
+      "Dor de Cabeca",
+      "Perda de Olfato",
+      "Dor no Corpo",
+      "Coriza"
+    ],
+    "temperatura_corporal": 39.6,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Asma",
+      "Imunossupressao",
+      "Diabetes"
+    ],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 5,
+    "observacoes_medicas": "Nostrum nulla officia libero sunt laboriosam assumenda."
+  },
+  {
+    "cpf_paciente": "012.770.632-14",
+    "nome_completo": "Otto Costa",
+    "data_nascimento": {
+      "$date": "1985-07-06T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-01-28T23:53:55.321437Z"
+    },
+    "dados_demograficos": {
+      "idade": 40,
+      "genero": "Outro",
+      "ocupacao": "Motorista"
+    },
+    "endereco": {
+      "logradouro": "Rua de da Cruz",
+      "numero": "4499",
+      "bairro": "Vila Mariana",
+      "cidade": "Osasco",
+      "uf": "SP",
+      "cep": "65787598"
+    },
+    "sintomas_relatados": [
+      "Perda de Olfato",
+      "Falta de Ar",
+      "Manchas na Pele"
+    ],
+    "temperatura_corporal": 36.7,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Buenos Aires",
+        "Lisboa"
+      ]
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Harum debitis eum dolor tempore quod animi voluptatibus minus quisquam voluptatum voluptate."
+  },
+  {
+    "cpf_paciente": "037.129.387-13",
+    "nome_completo": "Isaque da Mata",
+    "data_nascimento": {
+      "$date": "1947-01-05T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-05-20T19:53:55.321569Z"
+    },
+    "dados_demograficos": {
+      "idade": 79,
+      "genero": "Outro",
+      "ocupacao": "Aposentado"
+    },
+    "endereco": {
+      "logradouro": "Avenida de Teixeira",
+      "numero": "1985",
+      "bairro": "Campo Belo",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "cep": "96522395"
+    },
+    "sintomas_relatados": [
+      "Febre",
+      "Perda de Paladar"
+    ],
+    "temperatura_corporal": 37.8,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Gestante",
+      "Hipertensao"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Totam adipisci praesentium veniam natus natus deleniti voluptates sunt laudantium est laudantium."
+  },
+  {
+    "cpf_paciente": "262.218.909-50",
+    "nome_completo": "Igor Pereira",
+    "data_nascimento": {
+      "$date": "1945-09-01T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-27T14:53:55.321724Z"
+    },
+    "dados_demograficos": {
+      "idade": 80,
+      "genero": "Nao informado",
+      "ocupacao": "Enfermeiro"
+    },
+    "endereco": {
+      "logradouro": "Alameda Moura",
+      "numero": "3500",
+      "bairro": "Pinheiros",
+      "cidade": "Santo Andre",
+      "uf": "SP",
+      "cep": "05932-525"
+    },
+    "sintomas_relatados": [
+      "Perda de Paladar",
+      "Tosse Seca"
+    ],
+    "temperatura_corporal": 38.5,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Lisboa",
+        "Salvador"
+      ]
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Accusantium nesciunt totam quo sed similique vero fuga."
+  },
+  {
+    "cpf_paciente": "656.523.413-27",
+    "nome_completo": "Beatriz Fernandes",
+    "data_nascimento": {
+      "$date": "2023-07-03T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-12T00:53:55.321824Z"
+    },
+    "dados_demograficos": {
+      "idade": 2,
+      "genero": "Outro",
+      "ocupacao": "Aposentado"
+    },
+    "endereco": {
+      "logradouro": "Largo João Gabriel Castro",
+      "numero": "449",
+      "bairro": "Santana",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "cep": "75289-539"
+    },
+    "sintomas_relatados": [
+      "Perda de Olfato"
+    ],
+    "temperatura_corporal": 38.0,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Salvador",
+        "Buenos Aires",
+        "Manaus"
+      ]
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Aguardando",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Fugiat quasi eos debitis a praesentium nemo sed quo."
+  },
+  {
+    "cpf_paciente": "180.552.696-02",
+    "nome_completo": "Fernando Pereira",
+    "data_nascimento": {
+      "$date": "2010-08-14T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-05T02:53:55.321923Z"
+    },
+    "dados_demograficos": {
+      "idade": 15,
+      "genero": "Masculino",
+      "ocupacao": "Aposentado"
+    },
+    "endereco": {
+      "logradouro": "Vale Pedro Miguel Porto",
+      "numero": "7727",
+      "bairro": "Vila Mariana",
+      "cidade": "Sao Paulo",
+      "uf": "SP",
+      "cep": "72513552"
+    },
+    "sintomas_relatados": [
+      "Falta de Ar",
+      "Febre",
+      "Manchas na Pele"
+    ],
+    "temperatura_corporal": 38.3,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Cardiopatia"
+    ],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 5,
+    "observacoes_medicas": "Reprehenderit pariatur quas excepturi accusamus distinctio possimus expedita."
+  },
+  {
+    "cpf_paciente": "486.661.889-28",
+    "nome_completo": "Srta. Ana Julia Gomes",
+    "data_nascimento": {
+      "$date": "1948-02-02T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-05-02T11:53:55.322020Z"
+    },
+    "dados_demograficos": {
+      "idade": 78,
+      "genero": "Feminino",
+      "ocupacao": "Enfermeiro"
+    },
+    "endereco": {
+      "logradouro": "Pátio Lucas Gabriel Jesus",
+      "numero": "1304",
+      "bairro": "Mooca",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "cep": "65861-793"
+    },
+    "sintomas_relatados": [
+      "Dor de Cabeca"
+    ],
+    "temperatura_corporal": 38.1,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Brasilia",
+        "Buenos Aires"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Diabetes"
+    ],
+    "resultado_exame": "Nao Realizado",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Iste reiciendis alias accusantium ea autem exercitationem suscipit cum."
+  },
+  {
+    "cpf_paciente": "799.042.102-09",
+    "nome_completo": "Ayla Fernandes",
+    "data_nascimento": {
+      "$date": "1943-08-05T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-21T19:53:55.322124Z"
+    },
+    "dados_demograficos": {
+      "idade": 82,
+      "genero": "Masculino",
+      "ocupacao": "Comerciante"
+    },
+    "endereco": {
+      "logradouro": "Vale de Mendes",
+      "numero": "5690",
+      "bairro": "Santana",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "cep": "62962015"
+    },
+    "sintomas_relatados": [
+      "Dor de Cabeca"
+    ],
+    "temperatura_corporal": 37.3,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Lisboa",
+        "Recife",
+        "Rio de Janeiro"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Gestante",
+      "Hipertensao",
+      "Diabetes"
+    ],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Voluptate illum mollitia unde molestiae optio error atque hic mollitia."
+  },
+  {
+    "cpf_paciente": "177.850.792-18",
+    "nome_completo": "Benjamim Fonseca",
+    "data_nascimento": {
+      "$date": "2000-03-15T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-04T14:53:55.322214Z"
+    },
+    "dados_demograficos": {
+      "idade": 26,
+      "genero": "Outro",
+      "ocupacao": "Aposentado"
+    },
+    "endereco": {
+      "logradouro": "Praça Borges",
+      "numero": "1695",
+      "bairro": "Vila Mariana",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "cep": "97310-324"
+    },
+    "sintomas_relatados": [
+      "Dor no Corpo"
+    ],
+    "temperatura_corporal": 39.1,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Asma",
+      "Imunossupressao",
+      "Diabetes"
+    ],
+    "resultado_exame": "Aguardando",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Labore blanditiis quos iusto tempora eaque odit harum."
+  },
+  {
+    "cpf_paciente": "208.635.365-06",
+    "nome_completo": "Maria Eduarda Cirino",
+    "data_nascimento": {
+      "$date": "1983-11-18T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-17T17:53:55.322363Z"
+    },
+    "dados_demograficos": {
+      "idade": 42,
+      "genero": "Outro",
+      "ocupacao": "Professor"
+    },
+    "endereco": {
+      "logradouro": "Área Vinicius Macedo",
+      "numero": "8235",
+      "bairro": "Centro",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "cep": "43490-211"
+    },
+    "sintomas_relatados": [
+      "Febre"
+    ],
+    "temperatura_corporal": 36.6,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Rio de Janeiro",
+        "Manaus",
+        "Lisboa"
+      ]
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Repellat impedit quidem dolorem aperiam harum minima vitae porro vel nemo doloremque."
+  },
+  {
+    "cpf_paciente": "949.375.973-37",
+    "nome_completo": "Miguel Silva",
+    "data_nascimento": {
+      "$date": "1974-01-22T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-17T02:53:55.322594Z"
+    },
+    "dados_demograficos": {
+      "idade": 52,
+      "genero": "Masculino",
+      "ocupacao": "Motorista"
+    },
+    "endereco": {
+      "logradouro": "Rodovia Oliveira",
+      "numero": "114",
+      "bairro": "Campo Belo",
+      "cidade": "Sao Paulo",
+      "uf": "SP",
+      "cep": "17223320"
+    },
+    "sintomas_relatados": [
+      "Diarreia",
+      "Dor de Cabeca",
+      "Manchas na Pele",
+      "Perda de Olfato"
+    ],
+    "temperatura_corporal": 36.6,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Diabetes",
+      "Imunossupressao"
+    ],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Aspernatur placeat dicta reprehenderit corporis nisi eum quas rem assumenda nam mollitia sequi."
+  },
+  {
+    "cpf_paciente": "413.836.702-00",
+    "nome_completo": "Alice Viana",
+    "data_nascimento": {
+      "$date": "2004-02-11T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-19T11:53:55.322698Z"
+    },
+    "dados_demograficos": {
+      "idade": 22,
+      "genero": "Feminino",
+      "ocupacao": "Professor"
+    },
+    "endereco": {
+      "logradouro": "Vale de Pastor",
+      "numero": "3802",
+      "bairro": "Campo Belo",
+      "cidade": "Osasco",
+      "uf": "SP",
+      "cep": "16229-991"
+    },
+    "sintomas_relatados": [
+      "Falta de Ar",
+      "Diarreia",
+      "Nausea"
+    ],
+    "temperatura_corporal": 37.7,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 5,
+    "observacoes_medicas": "Natus aut enim modi exercitationem illum fugit laborum."
+  },
+  {
+    "cpf_paciente": "199.062.344-15",
+    "nome_completo": "Ana Carolina Cavalcanti",
+    "data_nascimento": {
+      "$date": "2016-04-06T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-02T09:53:55.322794Z"
+    },
+    "dados_demograficos": {
+      "idade": 10,
+      "genero": "Nao informado",
+      "ocupacao": "Analista"
+    },
+    "endereco": {
+      "logradouro": "Passarela João Pedro Pinto",
+      "numero": "5355",
+      "bairro": "Tatuape",
+      "cidade": "Santo Andre",
+      "uf": "SP",
+      "cep": "06530-745"
+    },
+    "sintomas_relatados": [
+      "Dispneia"
+    ],
+    "temperatura_corporal": 36.8,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Excepturi recusandae est sapiente similique placeat voluptas."
+  },
+  {
+    "cpf_paciente": "756.185.374-27",
+    "nome_completo": "Kaique Souza",
+    "data_nascimento": {
+      "$date": "1964-05-29T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-23T11:53:55.322907Z"
+    },
+    "dados_demograficos": {
+      "idade": 61,
+      "genero": "Feminino",
+      "ocupacao": "Professor"
+    },
+    "endereco": {
+      "logradouro": "Largo Vitor Gabriel Siqueira",
+      "numero": "2592",
+      "bairro": "Santana",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "cep": "91373-678"
+    },
+    "sintomas_relatados": [
+      "Fadiga"
+    ],
+    "temperatura_corporal": 35.7,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Salvador",
+        "Rio de Janeiro"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Imunossupressao"
+    ],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 1,
+    "observacoes_medicas": "Reprehenderit maiores culpa est magni consequatur sed sunt adipisci deserunt rerum saepe."
+  },
+  {
+    "cpf_paciente": "206.788.317-85",
+    "nome_completo": "Rafael Aragão",
+    "data_nascimento": {
+      "$date": "1967-05-05T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-05-08T15:53:55.323113Z"
+    },
+    "dados_demograficos": {
+      "idade": 59,
+      "genero": "Feminino",
+      "ocupacao": "Professor"
+    },
+    "endereco": {
+      "logradouro": "Estrada Yan Freitas",
+      "numero": "1020",
+      "bairro": "Mooca",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "cep": "86103-579"
+    },
+    "sintomas_relatados": [
+      "Dor no Corpo",
+      "Perda de Paladar"
+    ],
+    "temperatura_corporal": 36.5,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Debitis sit nesciunt expedita cum tempora quibusdam porro eligendi harum cum nemo vitae sequi."
+  },
+  {
+    "cpf_paciente": "101.372.151-93",
+    "nome_completo": "Gustavo da Mata",
+    "data_nascimento": {
+      "$date": "2021-06-29T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-05-16T05:53:55.323218Z"
+    },
+    "dados_demograficos": {
+      "idade": 4,
+      "genero": "Feminino",
+      "ocupacao": "Motorista"
+    },
+    "endereco": {
+      "logradouro": "Pátio de Moraes",
+      "numero": "9412",
+      "bairro": "Campo Belo",
+      "cidade": "Santo Andre",
+      "uf": "SP",
+      "cep": "07229034"
+    },
+    "sintomas_relatados": [
+      "Dor no Corpo",
+      "Falta de Ar",
+      "Diarreia",
+      "Manchas na Pele"
+    ],
+    "temperatura_corporal": 37.9,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Rem esse vitae odit incidunt fugiat expedita dolorum iure perspiciatis repudiandae id aut maiores optio sapiente."
+  },
+  {
+    "cpf_paciente": "099.934.768-38",
+    "nome_completo": "Larissa da Rosa",
+    "data_nascimento": {
+      "$date": "1984-04-26T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-21T18:53:55.323440Z"
+    },
+    "dados_demograficos": {
+      "idade": 42,
+      "genero": "Feminino",
+      "ocupacao": "Enfermeiro"
+    },
+    "endereco": {
+      "logradouro": "Colônia de Mendes",
+      "numero": "6285",
+      "bairro": "Pinheiros",
+      "cidade": "Santo Andre",
+      "uf": "SP",
+      "cep": "54544432"
+    },
+    "sintomas_relatados": [
+      "Falta de Ar",
+      "Perda de Paladar",
+      "Tosse",
+      "Dor no Corpo"
+    ],
+    "temperatura_corporal": 36.5,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Hipertensao"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Quisquam tempore rem rem nobis optio perspiciatis quam omnis voluptatum ea in harum alias provident."
+  },
+  {
+    "cpf_paciente": "985.642.059-80",
+    "nome_completo": "Luigi Silveira",
+    "data_nascimento": {
+      "$date": "2011-03-29T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-23T19:53:55.323580Z"
+    },
+    "dados_demograficos": {
+      "idade": 15,
+      "genero": "Outro",
+      "ocupacao": "Professor"
+    },
+    "endereco": {
+      "logradouro": "Fazenda de Rodrigues",
+      "numero": "7738",
+      "bairro": "Tatuape",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "cep": "58428-241"
+    },
+    "sintomas_relatados": [
+      "Fadiga",
+      "Falta de Ar",
+      "Manchas na Pele",
+      "Dor de Garganta",
+      "Febre"
+    ],
+    "temperatura_corporal": 40.3,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Gestante",
+      "Asma",
+      "Cardiopatia"
+    ],
+    "resultado_exame": "Aguardando",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Consectetur ea repellat quis delectus perspiciatis excepturi at explicabo quia esse ratione ex ea."
+  },
+  {
+    "cpf_paciente": "039.652.239-41",
+    "nome_completo": "Bárbara Melo",
+    "data_nascimento": {
+      "$date": "1973-05-28T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-10T20:53:55.323686Z"
+    },
+    "dados_demograficos": {
+      "idade": 52,
+      "genero": "Outro",
+      "ocupacao": "Estudante"
+    },
+    "endereco": {
+      "logradouro": "Vereda Pacheco",
+      "numero": "472",
+      "bairro": "Tatuape",
+      "cidade": "Campinas",
+      "uf": "SP",
+      "cep": "73816846"
+    },
+    "sintomas_relatados": [
+      "Tosse Seca",
+      "Fadiga"
+    ],
+    "temperatura_corporal": 38.2,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Asma"
+    ],
+    "resultado_exame": "Aguardando",
+    "nivel_gravidade_risco": 4,
+    "observacoes_medicas": "Sit corrupti voluptatibus exercitationem voluptates tempora voluptates."
+  },
+  {
+    "cpf_paciente": "308.705.932-34",
+    "nome_completo": "Sr. Bruno Mendonça",
+    "data_nascimento": {
+      "$date": "1952-11-16T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-07T21:53:55.323797Z"
+    },
+    "dados_demograficos": {
+      "idade": 73,
+      "genero": "Masculino",
+      "ocupacao": "Aposentado"
+    },
+    "endereco": {
+      "logradouro": "Vereda Luiz Gustavo Dias",
+      "numero": "5311",
+      "bairro": "Centro",
+      "cidade": "Sao Paulo",
+      "uf": "SP",
+      "cep": "07432927"
+    },
+    "sintomas_relatados": [
+      "Fadiga",
+      "Diarreia",
+      "Manchas na Pele",
+      "Coriza",
+      "Dor de Garganta"
+    ],
+    "temperatura_corporal": 36.2,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Salvador",
+        "Rio de Janeiro",
+        "Brasilia"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Hipertensao",
+      "Cardiopatia"
+    ],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Consectetur inventore inventore inventore labore a modi quas."
+  },
+  {
+    "cpf_paciente": "675.289.539-20",
+    "nome_completo": "Sr. Antony Rocha",
+    "data_nascimento": {
+      "$date": "1935-04-20T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-06T14:53:55.323905Z"
+    },
+    "dados_demograficos": {
+      "idade": 91,
+      "genero": "Nao informado",
+      "ocupacao": "Enfermeiro"
+    },
+    "endereco": {
+      "logradouro": "Vereda Siqueira",
+      "numero": "4835",
+      "bairro": "Pinheiros",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "cep": "35421689"
+    },
+    "sintomas_relatados": [
+      "Tosse Seca",
+      "Dor no Corpo",
+      "Nausea"
+    ],
+    "temperatura_corporal": 39.0,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Imunossupressao",
+      "Diabetes",
+      "Asma"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 5,
+    "observacoes_medicas": "Cumque reprehenderit error enim quas nisi excepturi suscipit voluptatum exercitationem temporibus."
+  },
+  {
+    "cpf_paciente": "391.725.135-35",
+    "nome_completo": "Enzo Guerra",
+    "data_nascimento": {
+      "$date": "1982-04-12T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-11T14:53:55.324078Z"
+    },
+    "dados_demograficos": {
+      "idade": 44,
+      "genero": "Feminino",
+      "ocupacao": "Aposentado"
+    },
+    "endereco": {
+      "logradouro": "Fazenda Câmara",
+      "numero": "5510",
+      "bairro": "Itaquera",
+      "cidade": "Sao Paulo",
+      "uf": "SP",
+      "cep": "30982150"
+    },
+    "sintomas_relatados": [
+      "Perda de Paladar",
+      "Diarreia",
+      "Manchas na Pele",
+      "Dispneia",
+      "Febre"
+    ],
+    "temperatura_corporal": 36.8,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Imunossupressao"
+    ],
+    "resultado_exame": "Nao Realizado",
+    "nivel_gravidade_risco": 5,
+    "observacoes_medicas": "Soluta ducimus modi aliquid voluptatum optio officiis accusantium porro impedit fugit molestias."
+  },
+  {
+    "cpf_paciente": "626.765.861-90",
+    "nome_completo": "Srta. Gabrielly Sales",
+    "data_nascimento": {
+      "$date": "1997-12-13T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-02-04T04:53:55.324215Z"
+    },
+    "dados_demograficos": {
+      "idade": 28,
+      "genero": "Masculino",
+      "ocupacao": "Motorista"
+    },
+    "endereco": {
+      "logradouro": "Vereda de Albuquerque",
+      "numero": "7403",
+      "bairro": "Vila Mariana",
+      "cidade": "Sao Paulo",
+      "uf": "SP",
+      "cep": "61849-926"
+    },
+    "sintomas_relatados": [
+      "Nausea",
+      "Tosse Seca"
+    ],
+    "temperatura_corporal": 36.9,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Asma",
+      "Diabetes"
+    ],
+    "resultado_exame": "Positivo",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Maiores nulla eligendi quos libero non quod rerum."
+  },
+  {
+    "cpf_paciente": "159.970.629-61",
+    "nome_completo": "Dr. Juan Castro",
+    "data_nascimento": {
+      "$date": "1960-10-31T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-01-28T06:53:55.324322Z"
+    },
+    "dados_demograficos": {
+      "idade": 65,
+      "genero": "Masculino",
+      "ocupacao": "Professor"
+    },
+    "endereco": {
+      "logradouro": "Sítio Monteiro",
+      "numero": "1669",
+      "bairro": "Tatuape",
+      "cidade": "Guarulhos",
+      "uf": "SP",
+      "cep": "75300119"
+    },
+    "sintomas_relatados": [
+      "Dor de Cabeca",
+      "Tosse Seca",
+      "Diarreia"
+    ],
+    "temperatura_corporal": 40.2,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Buenos Aires",
+        "Brasilia"
+      ]
+    },
+    "condicoes_preexistentes": [
+      "Hipertensao",
+      "Cardiopatia"
+    ],
+    "resultado_exame": "Aguardando",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Corrupti at maiores quam aut ducimus doloremque voluptates eos iure aut cupiditate aliquam enim."
+  },
+  {
+    "cpf_paciente": "720.506.149-00",
+    "nome_completo": "Bruna Brito",
+    "data_nascimento": {
+      "$date": "1975-12-11T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-03-21T13:53:55.324518Z"
+    },
+    "dados_demograficos": {
+      "idade": 50,
+      "genero": "Feminino",
+      "ocupacao": "Professor"
+    },
+    "endereco": {
+      "logradouro": "Aeroporto Carvalho",
+      "numero": "3400",
+      "bairro": "Pinheiros",
+      "cidade": "Osasco",
+      "uf": "SP",
+      "cep": "55794155"
+    },
+    "sintomas_relatados": [
+      "Dor de Cabeca",
+      "Falta de Ar",
+      "Perda de Olfato",
+      "Manchas na Pele",
+      "Fadiga"
+    ],
+    "temperatura_corporal": 40.2,
+    "historico_viagem": {
+      "viajou_14dias": true,
+      "locais_visitados": [
+        "Lisboa",
+        "Rio de Janeiro"
+      ]
+    },
+    "condicoes_preexistentes": [],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 3,
+    "observacoes_medicas": "Beatae id itaque saepe porro laboriosam in suscipit cumque."
+  },
+  {
+    "cpf_paciente": "652.704.774-67",
+    "nome_completo": "Dra. Ana Liz Castro",
+    "data_nascimento": {
+      "$date": "1951-06-03T00:00:00Z"
+    },
+    "data_triagem": {
+      "$date": "2026-04-23T11:53:55.324638Z"
+    },
+    "dados_demograficos": {
+      "idade": 74,
+      "genero": "Feminino",
+      "ocupacao": "Motorista"
+    },
+    "endereco": {
+      "logradouro": "Pátio Pastor",
+      "numero": "1594",
+      "bairro": "Vila Mariana",
+      "cidade": "Osasco",
+      "uf": "SP",
+      "cep": "97296-590"
+    },
+    "sintomas_relatados": [
+      "Manchas na Pele",
+      "Perda de Paladar",
+      "Coriza"
+    ],
+    "temperatura_corporal": 39.4,
+    "historico_viagem": {
+      "viajou_14dias": false,
+      "locais_visitados": []
+    },
+    "condicoes_preexistentes": [
+      "Gestante",
+      "Asma",
+      "Diabetes"
+    ],
+    "resultado_exame": "Negativo",
+    "nivel_gravidade_risco": 2,
+    "observacoes_medicas": "Laboriosam laborum suscipit ipsam aperiam omnis accusamus sit minima."
+  }
+]

@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="toolbar">
+  <div>
+    <h1>{{ registro.nome_completo }}</h1>
+    <p>{{ registro.cpf_paciente }} - {{ registro.endereco.bairro }}, {{ registro.endereco.cidade }}</p>
+  </div>
+  <div class="actions">
+    <a class="button" href="{{ url_for('report', id=registro._id) }}">PDF</a>
+    <a class="button" href="{{ url_for('update', id=registro._id) }}">Editar</a>
+    <form method="post" action="{{ url_for('delete', id=registro._id) }}" onsubmit="return confirm('Excluir este registro?')">
+      <button class="button danger-button" type="submit">Excluir</button>
+    </form>
+  </div>
+</section>
+
+<div class="detail-grid">
+  <section>
+    <h2>Dados clinicos</h2>
+    <p><strong>Resultado:</strong> {{ registro.resultado_exame }}</p>
+    <p><strong>Risco:</strong> {{ registro.nivel_gravidade_risco }}</p>
+    <p><strong>Temperatura:</strong> {{ registro.temperatura_corporal }} C</p>
+    <p><strong>Sintomas:</strong> {{ registro.sintomas_relatados|join(", ") }}</p>
+    <p><strong>Condicoes:</strong> {{ registro.condicoes_preexistentes|join(", ") or "-" }}</p>
+  </section>
+  <section>
+    <h2>Demografia e exposicao</h2>
+    <p><strong>Idade:</strong> {{ registro.dados_demograficos.idade }}</p>
+    <p><strong>Genero:</strong> {{ registro.dados_demograficos.genero }}</p>
+    <p><strong>Ocupacao:</strong> {{ registro.dados_demograficos.ocupacao }}</p>
+    <p><strong>Viajou:</strong> {{ "Sim" if registro.historico_viagem.viajou_14dias else "Nao" }}</p>
+    <p><strong>Locais:</strong> {{ registro.historico_viagem.locais_visitados|join(", ") or "-" }}</p>
+  </section>
+  <section class="wide">
+    <h2>Observacoes</h2>
+    <p>{{ registro.observacoes_medicas or "-" }}</p>
+  </section>
+</div>
+{% endblock %}

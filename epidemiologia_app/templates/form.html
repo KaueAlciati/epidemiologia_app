@@ -1,0 +1,105 @@
+{% extends "base.html" %}
+{% block top_title %}Nova Triagem Epidemiologica{% endblock %}
+{% block content %}
+<section class="triage-heading">
+  <div>
+    <div class="breadcrumb">PACIENTES &gt; NOVA TRIAGEM</div>
+    <h1>Formulario de Triagem Clinica</h1>
+    <p>Preencha os dados rigorosamente para monitoramento epidemiologico em tempo real.</p>
+  </div>
+  <div class="heading-actions">
+    <button class="button ghost" type="reset" form="triage-form">Limpar Tudo</button>
+    <button class="button primary" type="submit" form="triage-form">{{ "Finalizar Registro" if action == "Criar" else "Salvar Registro" }}</button>
+  </div>
+</section>
+
+<form id="triage-form" class="clinical-form" method="post">
+  <fieldset class="clinical-card card-blue">
+    <legend><span class="section-icon">1</span> Identificacao do Paciente</legend>
+    <div class="clinical-row patient-row">
+      <label>CPF<input name="cpf_paciente" placeholder="000.000.000-00" value="{{ registro.cpf_paciente if registro else '' }}" required></label>
+      <label>Nome completo<input name="nome_completo" placeholder="Digite o nome completo do paciente" value="{{ registro.nome_completo if registro else '' }}" required></label>
+      <label>Data de nascimento<input type="date" name="data_nascimento" value="{{ registro.data_nascimento.strftime('%Y-%m-%d') if registro and registro.data_nascimento else '' }}" required></label>
+    </div>
+    <div class="clinical-row demographic-row">
+      <label>Genero
+        <select name="genero">
+          {% for item in generos_opcoes %}
+            <option value="{{ item }}" {% if registro and registro.dados_demograficos.genero == item %}selected{% endif %}>{{ item }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <label>Ocupacao<input name="ocupacao" placeholder="Profissao ou ocupacao atual" value="{{ registro.dados_demograficos.ocupacao if registro else '' }}"></label>
+    </div>
+  </fieldset>
+
+  <fieldset class="clinical-card card-slate">
+    <legend><span class="section-icon">2</span> Localizacao Residencial</legend>
+    <div class="clinical-row location-row">
+      <label>CEP<input name="cep" placeholder="00000-000" value="{{ registro.endereco.cep if registro else '' }}"></label>
+      <label>Bairro<input name="bairro" value="{{ registro.endereco.bairro if registro else '' }}" required></label>
+      <label>Cidade<input name="cidade" value="{{ registro.endereco.cidade if registro else 'Sao Paulo' }}" required></label>
+      <label>UF<input name="uf" maxlength="2" value="{{ registro.endereco.uf if registro else 'SP' }}" required></label>
+    </div>
+    <div class="clinical-row address-row">
+      <label>Logradouro<input name="logradouro" value="{{ registro.endereco.logradouro if registro else '' }}"></label>
+      <label>Numero<input name="numero" value="{{ registro.endereco.numero if registro else '' }}"></label>
+    </div>
+  </fieldset>
+
+  <fieldset class="clinical-card card-dark">
+    <legend><span class="section-icon">3</span> Avaliacao Clinica Atual</legend>
+    <div class="checks symptoms-grid">
+      <span>Sintomas observados</span>
+      {% for item in ["Febre", "Tosse Seca", "Fadiga", "Dor de Cabeca", "Perda de Paladar", "Coriza", "Dor de Garganta", "Dispneia"] %}
+        <label><input type="checkbox" name="sintomas_relatados" value="{{ item }}" {% if registro and item in registro.sintomas_relatados %}checked{% endif %}>{{ item }}</label>
+      {% endfor %}
+    </div>
+    <div class="clinical-row diagnosis-row">
+      <label>Temperatura corporal (C)<input name="temperatura_corporal" placeholder="36.5" value="{{ registro.temperatura_corporal if registro else '' }}" required></label>
+      <label>Condicoes preexistentes<input name="condicoes_preexistentes_text" placeholder="Ex: Hipertensao, Diabetes, Asma" value="{{ registro.condicoes_preexistentes|join(', ') if registro else '' }}" disabled></label>
+    </div>
+    <div class="checks compact-checks">
+      <span>Marque as condicoes cadastradas</span>
+      {% for item in condicoes_opcoes %}
+        <label><input type="checkbox" name="condicoes_preexistentes" value="{{ item }}" {% if registro and item in registro.condicoes_preexistentes %}checked{% endif %}>{{ item }}</label>
+      {% endfor %}
+    </div>
+  </fieldset>
+
+  <fieldset class="clinical-card card-blue travel-card">
+    <legend><span class="section-icon">4</span> Vinculos Epidemiologicos</legend>
+    <div class="regional-alert">{{ alertas_regiao }} alertas na regiao</div>
+    <div class="clinical-row travel-row">
+      <div class="radio-group">
+        <span>Historico de viagem (ultimos 14 dias)</span>
+        <label><input type="checkbox" name="viajou_14dias" {% if registro and registro.historico_viagem.viajou_14dias %}checked{% endif %}>Sim</label>
+      </div>
+      <label>Locais visitados / cidades<textarea name="locais_visitados" rows="1" placeholder="Liste as cidades ou paises visitados">{{ registro.historico_viagem.locais_visitados|join(', ') if registro else '' }}</textarea></label>
+    </div>
+  </fieldset>
+
+  <fieldset class="clinical-card card-red">
+    <legend><span class="section-icon">5</span> Diagnostico e Conduta</legend>
+    <div class="clinical-row conduct-row">
+      <label>Resultado do exame (se disponivel)
+      <select name="resultado_exame">
+        {% for item in resultados_opcoes %}
+          <option value="{{ item }}" {% if registro and registro.resultado_exame == item %}selected{% endif %}>{{ item }}</option>
+        {% endfor %}
+      </select>
+      </label>
+      <label class="risk-slider">Nivel de gravidade (1-5)
+        <input type="range" min="1" max="5" name="nivel_gravidade_risco" value="{{ registro.nivel_gravidade_risco if registro else 1 }}" required>
+        <span class="risk-scale"><b>1</b><b>2</b><b>3</b><b>4</b><b>5</b></span>
+      </label>
+    </div>
+    <label>Observacoes medicas e conduta<textarea name="observacoes_medicas" rows="5" placeholder="Descreva a conduta clinica adotada, prescricoes e orientacoes de isolamento...">{{ registro.observacoes_medicas if registro else '' }}</textarea></label>
+  </fieldset>
+
+  <div class="actions clinical-bottom-actions">
+    <a class="button" href="{{ url_for('index') }}">Cancelar</a>
+    <button class="button primary" type="submit">{{ "Finalizar Registro" if action == "Criar" else "Salvar Registro" }}</button>
+  </div>
+</form>
+{% endblock %}

@@ -1,1 +1,0 @@
-# epidemiologia_app
